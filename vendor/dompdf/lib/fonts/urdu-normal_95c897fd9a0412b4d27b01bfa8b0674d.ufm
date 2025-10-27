@@ -1,0 +1,253 @@
+StartFontMetrics 4.1
+Notice Converted by PHP-font-lib
+Comment https://github.com/PhenX/php-font-lib
+EncodingScheme FontSpecific
+FontName Urdu_Emad_Nastaliq
+FontSubfamily Regular
+UniqueID Urdu_Emad_Nastaliq
+FullName Urdu_Emad_Nastaliq
+Version Version 1.00 85-09-21 jawad
+PostScriptName Urdu_Emad_Nastaliq
+Trademark jawad,  use unicode 640 for kashida
+Designer Jawad, Arif Karim, Aijaz Akhtar
+PreferredSubfamily Regular
+Weight Medium
+ItalicAngle 0
+IsFixedPitch false
+UnderlineThickness 10
+UnderlinePosition 0
+FontHeightOffset 25
+Ascender 1664
+Descender -794
+FontBBox -1165 -953 3903 1273
+StartCharMetrics 1480
+U 32 ; WX 108 ; N space ; G 1
+U 33 ; WX 187 ; N  ; G 110
+U 34 ; WX 401 ; N  ; G 1378
+U 35 ; WX 727 ; N  ; G 1379
+U 36 ; WX 545 ; N  ; G 1380
+U 37 ; WX 976 ; N  ; G 1381
+U 38 ; WX 673 ; N  ; G 1382
+U 39 ; WX 210 ; N  ; G 1383
+U 40 ; WX 579 ; N  ; G 126
+U 41 ; WX 516 ; N  ; G 127
+U 42 ; WX 545 ; N  ; G 1386
+U 43 ; WX 332 ; N  ; G 117
+U 44 ; WX 302 ; N  ; G 1388
+U 45 ; WX 331 ; N  ; G 118
+U 46 ; WX 129 ; N  ; G 111
+U 47 ; WX 305 ; N  ; G 116
+U 48 ; WX 500 ; N  ; G 150
+U 49 ; WX 500 ; N  ; G 151
+U 50 ; WX 500 ; N  ; G 152
+U 51 ; WX 500 ; N  ; G 153
+U 52 ; WX 500 ; N  ; G 154
+U 53 ; WX 500 ; N  ; G 155
+U 54 ; WX 500 ; N  ; G 156
+U 55 ; WX 500 ; N  ; G 157
+U 56 ; WX 500 ; N  ; G 158
+U 57 ; WX 500 ; N  ; G 159
+U 58 ; WX 267 ; N  ; G 114
+U 60 ; WX 454 ; N  ; G 124
+U 61 ; WX 334 ; N  ; G 123
+U 62 ; WX 454 ; N  ; G 125
+U 63 ; WX 473 ; N  ; G 1407
+U 64 ; WX 909 ; N  ; G 1408
+U 65 ; WX 599 ; N  ; G 1409
+U 66 ; WX 589 ; N  ; G 1410
+U 67 ; WX 600 ; N  ; G 1411
+U 68 ; WX 678 ; N  ; G 1412
+U 69 ; WX 561 ; N  ; G 1413
+U 70 ; WX 521 ; N  ; G 1414
+U 71 ; WX 667 ; N  ; G 1415
+U 72 ; WX 675 ; N  ; G 1416
+U 73 ; WX 373 ; N  ; G 1417
+U 74 ; WX 416 ; N  ; G 1418
+U 75 ; WX 587 ; N  ; G 1419
+U 76 ; WX 497 ; N  ; G 1420
+U 77 ; WX 770 ; N  ; G 1421
+U 78 ; WX 667 ; N  ; G 1422
+U 79 ; WX 707 ; N  ; G 1423
+U 80 ; WX 551 ; N  ; G 1424
+U 81 ; WX 707 ; N  ; G 1425
+U 82 ; WX 620 ; N  ; G 1426
+U 83 ; WX 557 ; N  ; G 1427
+U 84 ; WX 583 ; N  ; G 1428
+U 85 ; WX 655 ; N  ; G 1429
+U 86 ; WX 596 ; N  ; G 1430
+U 87 ; WX 901 ; N  ; G 1431
+U 88 ; WX 580 ; N  ; G 1432
+U 89 ; WX 576 ; N  ; G 1433
+U 90 ; WX 559 ; N  ; G 1434
+U 91 ; WX 116 ; N  ; G 128
+U 92 ; WX 382 ; N  ; G 1436
+U 93 ; WX 116 ; N  ; G 129
+U 94 ; WX 727 ; N  ; G 1438
+U 95 ; WX 545 ; N  ; G 1439
+U 96 ; WX 545 ; N  ; G 1440
+U 97 ; WX 524 ; N  ; G 1441
+U 98 ; WX 552 ; N  ; G 1442
+U 99 ; WX 461 ; N  ; G 1443
+U 100 ; WX 552 ; N  ; G 1444
+U 101 ; WX 526 ; N  ; G 1445
+U 102 ; WX 318 ; N  ; G 1446
+U 103 ; WX 552 ; N  ; G 1447
+U 104 ; WX 557 ; N  ; G 1448
+U 105 ; WX 228 ; N  ; G 1449
+U 106 ; WX 281 ; N  ; G 1450
+U 107 ; WX 498 ; N  ; G 1451
+U 108 ; WX 228 ; N  ; G 1452
+U 109 ; WX 839 ; N  ; G 1453
+U 110 ; WX 557 ; N  ; G 1454
+U 111 ; WX 542 ; N  ; G 1455
+U 112 ; WX 552 ; N  ; G 1456
+U 113 ; WX 552 ; N  ; G 1457
+U 114 ; WX 360 ; N  ; G 1458
+U 115 ; WX 446 ; N  ; G 1459
+U 116 ; WX 334 ; N  ; G 1460
+U 117 ; WX 557 ; N  ; G 1461
+U 118 ; WX 498 ; N  ; G 1462
+U 119 ; WX 742 ; N  ; G 1463
+U 120 ; WX 495 ; N  ; G 1464
+U 121 ; WX 498 ; N  ; G 1465
+U 122 ; WX 444 ; N  ; G 1466
+U 123 ; WX 318 ; N  ; G 130
+U 124 ; WX 382 ; N  ; G 1468
+U 125 ; WX 318 ; N  ; G 131
+U 171 ; WX 240 ; N  ; G 132
+U 173 ; WX 363 ; N  ; G 1389
+U 187 ; WX 240 ; N  ; G 133
+U 215 ; WX 333 ; N  ; G 119
+U 247 ; WX 318 ; N  ; G 120
+U 1536 ; WX 467 ; N  ; G 1353
+U 1537 ; WX 532 ; N  ; G 1354
+U 1538 ; WX 516 ; N  ; G 1365
+U 1539 ; WX 611 ; N  ; G 1356
+U 1548 ; WX 129 ; N  ; G 112
+U 1550 ; WX 516 ; N  ; G 1355
+U 1551 ; WX 542 ; N  ; G 1366
+U 1552 ; WX 0 ; N  ; G 1345
+U 1553 ; WX 0 ; N  ; G 1346
+U 1554 ; WX 0 ; N  ; G 1349
+U 1555 ; WX 0 ; N  ; G 1347
+U 1556 ; WX 0 ; N  ; G 1376
+U 1563 ; WX 318 ; N  ; G 115
+U 1567 ; WX 296 ; N  ; G 109
+U 1569 ; WX 307 ; N  ; G 2
+U 1570 ; WX 275 ; N uni0627 ; G 4
+U 1571 ; WX 354 ; N  ; G 5
+U 1572 ; WX 425 ; N  ; G 39
+U 1573 ; WX 425 ; N  ; G 6
+U 1574 ; WX 315 ; N  ; G 45
+U 1575 ; WX 286 ; N uni0622 ; G 3
+U 1576 ; WX 441 ; N uni0628 ; G 8
+U 1577 ; WX 448 ; N  ; G 43
+U 1578 ; WX 448 ; N uni062B ; G 10
+U 1579 ; WX 446 ; N afii57511 ; G 11
+U 1580 ; WX 315 ; N uni062C ; G 12
+U 1581 ; WX 286 ; N uni062D ; G 14
+U 1582 ; WX 275 ; N uni062E ; G 15
+U 1583 ; WX 354 ; N uni062F ; G 16
+U 1584 ; WX 425 ; N afii57512 ; G 17
+U 1585 ; WX 424 ; N uni0631 ; G 18
+U 1586 ; WX 441 ; N afii57513 ; G 19
+U 1587 ; WX 448 ; N uni0633 ; G 21
+U 1588 ; WX 446 ; N uni0634 ; G 22
+U 1589 ; WX 315 ; N uni0635 ; G 23
+U 1590 ; WX 286 ; N uni0636 ; G 24
+U 1591 ; WX 286 ; N uni0637 ; G 25
+U 1592 ; WX 275 ; N uni0638 ; G 26
+U 1593 ; WX 354 ; N uni0639 ; G 27
+U 1594 ; WX 425 ; N uni063A ; G 28
+U 1600 ; WX 0 ; N  ; G 102
+U 1601 ; WX 424 ; N  ; G 29
+U 1602 ; WX 522 ; N uni0642 ; G 31
+U 1603 ; WX 315 ; N  ; G 34
+U 1604 ; WX 286 ; N uni0644 ; G 35
+U 1605 ; WX 286 ; N uni0645 ; G 36
+U 1606 ; WX 275 ; N uni0646 ; G 37
+U 1607 ; WX 441 ; N .notdef ; G 41
+U 1608 ; WX 354 ; N afii57412 ; G 38
+U 1609 ; WX 286 ; N  ; G 47
+U 1610 ; WX 286 ; N  ; G 46
+U 1611 ; WX 66 ; N  ; G 78
+U 1612 ; WX 52 ; N  ; G 80
+U 1613 ; WX 65 ; N  ; G 79
+U 1614 ; WX 0 ; N  ; G 75
+U 1615 ; WX 45 ; N  ; G 77
+U 1616 ; WX 72 ; N  ; G 76
+U 1617 ; WX 73 ; N  ; G 81
+U 1618 ; WX 80 ; N  ; G 82
+U 1619 ; WX 0 ; N  ; G 1357
+U 1620 ; WX 0 ; N  ; G 103
+U 1621 ; WX 0 ; N  ; G 104
+U 1622 ; WX 0 ; N  ; G 1360
+U 1623 ; WX 0 ; N  ; G 1361
+U 1626 ; WX 0 ; N  ; G 100
+U 1627 ; WX 0 ; N  ; G 101
+U 1628 ; WX 0 ; N  ; G 99
+U 1629 ; WX 0 ; N  ; G 96
+U 1630 ; WX 0 ; N  ; G 97
+U 1631 ; WX 0 ; N  ; G 98
+U 1632 ; WX 346 ; N  ; G 160
+U 1633 ; WX 212 ; N  ; G 161
+U 1634 ; WX 386 ; N  ; G 162
+U 1635 ; WX 409 ; N  ; G 163
+U 1636 ; WX 420 ; N  ; G 164
+U 1637 ; WX 544 ; N  ; G 165
+U 1638 ; WX 367 ; N  ; G 166
+U 1639 ; WX 488 ; N  ; G 167
+U 1640 ; WX 583 ; N  ; G 168
+U 1641 ; WX 402 ; N  ; G 169
+U 1642 ; WX 375 ; N  ; G 121
+U 1643 ; WX 333 ; N  ; G 113
+U 1645 ; WX 409 ; N  ; G 122
+U 1646 ; WX 857 ; N  ; G 241
+U 1648 ; WX 39 ; N  ; G 1351
+U 1657 ; WX 286 ; N  ; G 1293
+U 1662 ; WX 522 ; N afii57506 ; G 9
+U 1670 ; WX 286 ; N afii57507 ; G 13
+U 1672 ; WX 286 ; N  ; G 1296
+U 1681 ; WX 286 ; N  ; G 1295
+U 1688 ; WX 522 ; N uni0632 ; G 20
+U 1705 ; WX 448 ; N .notdef ; G 32
+U 1711 ; WX 446 ; N afii57509 ; G 33
+U 1722 ; WX 286 ; N  ; G 1261
+U 1726 ; WX 441 ; N .notdef ; G 41
+U 1728 ; WX 522 ; N  ; G 42
+U 1729 ; WX 424 ; N .notdef ; G 40
+U 1730 ; WX 522 ; N  ; G 42
+U 1731 ; WX 448 ; N  ; G 43
+U 1740 ; WX 446 ; N  ; G 44
+U 1746 ; WX 286 ; N  ; G 1297
+U 1747 ; WX 1320 ; N  ; G 1474
+U 1748 ; WX 524 ; N  ; G 1333
+U 1763 ; WX 0 ; N  ; G 102
+U 1776 ; WX 346 ; N  ; G 170
+U 1777 ; WX 212 ; N  ; G 171
+U 1778 ; WX 386 ; N  ; G 172
+U 1779 ; WX 409 ; N  ; G 173
+U 1780 ; WX 420 ; N  ; G 174
+U 1781 ; WX 544 ; N  ; G 175
+U 1782 ; WX 367 ; N  ; G 176
+U 1783 ; WX 488 ; N  ; G 177
+U 1784 ; WX 583 ; N  ; G 178
+U 1785 ; WX 402 ; N  ; G 179
+U 8204 ; WX 0 ; N  ; G 105
+U 8205 ; WX 0 ; N  ; G 106
+U 8206 ; WX 0 ; N  ; G 107
+U 8207 ; WX 0 ; N  ; G 108
+U 8216 ; WX 333 ; N  ; G 138
+U 8217 ; WX 333 ; N  ; G 139
+U 8220 ; WX 443 ; N  ; G 136
+U 8221 ; WX 443 ; N  ; G 137
+U 8226 ; WX 272 ; N  ; G 140
+U 8249 ; WX 318 ; N  ; G 134
+U 8250 ; WX 318 ; N  ; G 135
+U 9676 ; WX 0 ; N  ; G 141
+U 65010 ; WX 645 ; N  ; G 1364
+U 65016 ; WX 3973 ; N  ; G 1341
+U 65018 ; WX 1798 ; N  ; G 1342
+U 65019 ; WX 645 ; N  ; G 1364
+EndCharMetrics
+EndFontMetrics

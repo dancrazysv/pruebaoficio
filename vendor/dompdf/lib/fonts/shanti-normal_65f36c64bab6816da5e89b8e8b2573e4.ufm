@@ -1,0 +1,3133 @@
+StartFontMetrics 4.1
+Notice Converted by PHP-font-lib
+Comment https://github.com/PhenX/php-font-lib
+EncodingScheme FontSpecific
+Copyright Copyright (c) 2011 by vernon adams. All rights reserved.
+FontName Shanti
+FontSubfamily Regular
+UniqueID vernonadams: Shanti: 2011
+FullName Shanti
+Version Version 1.000
+PostScriptName Shanti
+LicenseURL http://scripts.sil.org/OFL
+Weight Medium
+ItalicAngle 0
+IsFixedPitch false
+UnderlineThickness 50
+UnderlinePosition -75
+FontHeightOffset 0
+Ascender 982
+Descender -292
+FontBBox -74 -292 1116 982
+StartCharMetrics 217
+U 32 ; WX 256 ; N space ; G 4
+U 33 ; WX 259 ; N exclam ; G 5
+U 34 ; WX 372 ; N quotedbl ; G 6
+U 35 ; WX 622 ; N numbersign ; G 7
+U 36 ; WX 537 ; N dollar ; G 8
+U 37 ; WX 802 ; N percent ; G 9
+U 38 ; WX 709 ; N ampersand ; G 10
+U 39 ; WX 213 ; N quotesingle ; G 11
+U 40 ; WX 283 ; N parenleft ; G 12
+U 41 ; WX 283 ; N parenright ; G 13
+U 42 ; WX 463 ; N asterisk ; G 14
+U 43 ; WX 548 ; N plus ; G 15
+U 44 ; WX 253 ; N comma ; G 16
+U 45 ; WX 379 ; N hyphen ; G 17
+U 46 ; WX 253 ; N period ; G 18
+U 47 ; WX 387 ; N slash ; G 19
+U 48 ; WX 568 ; N zero ; G 20
+U 49 ; WX 370 ; N one ; G 21
+U 50 ; WX 526 ; N two ; G 22
+U 51 ; WX 544 ; N three ; G 23
+U 52 ; WX 561 ; N four ; G 24
+U 53 ; WX 531 ; N five ; G 25
+U 54 ; WX 557 ; N six ; G 26
+U 55 ; WX 468 ; N seven ; G 27
+U 56 ; WX 568 ; N eight ; G 28
+U 57 ; WX 553 ; N nine ; G 29
+U 58 ; WX 253 ; N colon ; G 30
+U 59 ; WX 283 ; N semicolon ; G 31
+U 60 ; WX 568 ; N less ; G 32
+U 61 ; WX 619 ; N equal ; G 33
+U 62 ; WX 568 ; N greater ; G 34
+U 63 ; WX 431 ; N question ; G 35
+U 64 ; WX 802 ; N at ; G 36
+U 65 ; WX 632 ; N A ; G 37
+U 66 ; WX 620 ; N B ; G 38
+U 67 ; WX 604 ; N C ; G 39
+U 68 ; WX 684 ; N D ; G 40
+U 69 ; WX 556 ; N E ; G 41
+U 70 ; WX 525 ; N F ; G 42
+U 71 ; WX 668 ; N G ; G 43
+U 72 ; WX 692 ; N H ; G 44
+U 73 ; WX 282 ; N I ; G 45
+U 74 ; WX 281 ; N J ; G 46
+U 75 ; WX 601 ; N K ; G 47
+U 76 ; WX 500 ; N L ; G 48
+U 77 ; WX 874 ; N M ; G 49
+U 78 ; WX 726 ; N N ; G 50
+U 79 ; WX 724 ; N O ; G 51
+U 80 ; WX 566 ; N P ; G 52
+U 81 ; WX 716 ; N Q ; G 53
+U 82 ; WX 627 ; N R ; G 54
+U 83 ; WX 535 ; N S ; G 55
+U 84 ; WX 557 ; N T ; G 56
+U 85 ; WX 704 ; N U ; G 57
+U 86 ; WX 592 ; N V ; G 58
+U 87 ; WX 927 ; N W ; G 59
+U 88 ; WX 616 ; N X ; G 60
+U 89 ; WX 573 ; N Y ; G 61
+U 90 ; WX 573 ; N Z ; G 62
+U 91 ; WX 297 ; N bracketleft ; G 63
+U 92 ; WX 387 ; N backslash ; G 64
+U 93 ; WX 298 ; N bracketright ; G 65
+U 94 ; WX 538 ; N asciicircum ; G 66
+U 95 ; WX 545 ; N underscore ; G 67
+U 96 ; WX 398 ; N grave ; G 68
+U 97 ; WX 507 ; N a ; G 69
+U 98 ; WX 565 ; N b ; G 70
+U 99 ; WX 469 ; N c ; G 71
+U 100 ; WX 566 ; N d ; G 72
+U 101 ; WX 509 ; N e ; G 73
+U 102 ; WX 335 ; N f ; G 74
+U 103 ; WX 569 ; N g ; G 75
+U 104 ; WX 561 ; N h ; G 76
+U 105 ; WX 270 ; N i ; G 77
+U 106 ; WX 272 ; N j ; G 78
+U 107 ; WX 508 ; N k ; G 79
+U 108 ; WX 275 ; N l ; G 80
+U 109 ; WX 887 ; N m ; G 81
+U 110 ; WX 584 ; N n ; G 82
+U 111 ; WX 551 ; N o ; G 83
+U 112 ; WX 566 ; N p ; G 84
+U 113 ; WX 564 ; N q ; G 85
+U 114 ; WX 366 ; N r ; G 86
+U 115 ; WX 450 ; N s ; G 87
+U 116 ; WX 342 ; N t ; G 88
+U 117 ; WX 560 ; N u ; G 89
+U 118 ; WX 502 ; N v ; G 90
+U 119 ; WX 741 ; N w ; G 91
+U 120 ; WX 513 ; N x ; G 92
+U 121 ; WX 500 ; N y ; G 93
+U 122 ; WX 432 ; N z ; G 94
+U 123 ; WX 350 ; N braceleft ; G 95
+U 124 ; WX 243 ; N bar ; G 96
+U 125 ; WX 350 ; N braceright ; G 97
+U 126 ; WX 590 ; N asciitilde ; G 98
+U 160 ; WX 256 ; N uni00A0 ; G 99
+U 161 ; WX 259 ; N exclamdown ; G 100
+U 162 ; WX 465 ; N cent ; G 101
+U 163 ; WX 568 ; N sterling ; G 102
+U 164 ; WX 716 ; N currency ; G 103
+U 165 ; WX 587 ; N yen ; G 104
+U 166 ; WX 252 ; N brokenbar ; G 105
+U 167 ; WX 466 ; N section ; G 106
+U 168 ; WX 398 ; N dieresis ; G 107
+U 169 ; WX 804 ; N copyright ; G 108
+U 170 ; WX 376 ; N ordfeminine ; G 109
+U 171 ; WX 483 ; N guillemotleft ; G 110
+U 172 ; WX 613 ; N logicalnot ; G 111
+U 174 ; WX 803 ; N registered ; G 112
+U 175 ; WX 267 ; N macron ; G 113
+U 176 ; WX 395 ; N degree ; G 114
+U 177 ; WX 593 ; N plusminus ; G 115
+U 178 ; WX 452 ; N twosuperior ; G 116
+U 179 ; WX 456 ; N threesuperior ; G 117
+U 180 ; WX 398 ; N acute ; G 118
+U 181 ; WX 555 ; N mu ; G 119
+U 182 ; WX 597 ; N paragraph ; G 120
+U 183 ; WX 249 ; N periodcentered ; G 121
+U 184 ; WX 235 ; N cedilla ; G 122
+U 185 ; WX 309 ; N onesuperior ; G 123
+U 186 ; WX 368 ; N ordmasculine ; G 124
+U 187 ; WX 484 ; N guillemotright ; G 125
+U 188 ; WX 960 ; N onequarter ; G 126
+U 189 ; WX 965 ; N onehalf ; G 127
+U 190 ; WX 1080 ; N threequarters ; G 128
+U 191 ; WX 431 ; N questiondown ; G 129
+U 192 ; WX 632 ; N Agrave ; G 130
+U 193 ; WX 632 ; N Aacute ; G 131
+U 194 ; WX 632 ; N Acircumflex ; G 132
+U 195 ; WX 632 ; N Atilde ; G 133
+U 196 ; WX 632 ; N Adieresis ; G 134
+U 197 ; WX 632 ; N Aring ; G 135
+U 198 ; WX 886 ; N AE ; G 136
+U 199 ; WX 605 ; N Ccedilla ; G 137
+U 200 ; WX 556 ; N Egrave ; G 138
+U 201 ; WX 556 ; N Eacute ; G 139
+U 202 ; WX 556 ; N Ecircumflex ; G 140
+U 203 ; WX 556 ; N Edieresis ; G 141
+U 204 ; WX 282 ; N Igrave ; G 142
+U 205 ; WX 282 ; N Iacute ; G 143
+U 206 ; WX 282 ; N Icircumflex ; G 144
+U 207 ; WX 282 ; N Idieresis ; G 145
+U 208 ; WX 685 ; N Eth ; G 146
+U 209 ; WX 726 ; N Ntilde ; G 147
+U 210 ; WX 724 ; N Ograve ; G 148
+U 211 ; WX 724 ; N Oacute ; G 149
+U 212 ; WX 724 ; N Ocircumflex ; G 150
+U 213 ; WX 724 ; N Otilde ; G 151
+U 214 ; WX 724 ; N Odieresis ; G 152
+U 215 ; WX 507 ; N multiply ; G 153
+U 216 ; WX 725 ; N Oslash ; G 154
+U 217 ; WX 704 ; N Ugrave ; G 155
+U 218 ; WX 704 ; N Uacute ; G 156
+U 219 ; WX 704 ; N Ucircumflex ; G 157
+U 220 ; WX 704 ; N Udieresis ; G 158
+U 221 ; WX 573 ; N Yacute ; G 159
+U 222 ; WX 566 ; N Thorn ; G 160
+U 223 ; WX 586 ; N germandbls ; G 161
+U 224 ; WX 507 ; N agrave ; G 162
+U 225 ; WX 507 ; N aacute ; G 163
+U 226 ; WX 507 ; N acircumflex ; G 164
+U 227 ; WX 507 ; N atilde ; G 165
+U 228 ; WX 507 ; N adieresis ; G 166
+U 229 ; WX 507 ; N aring ; G 167
+U 230 ; WX 810 ; N ae ; G 168
+U 231 ; WX 469 ; N ccedilla ; G 169
+U 232 ; WX 509 ; N egrave ; G 170
+U 233 ; WX 509 ; N eacute ; G 171
+U 234 ; WX 509 ; N ecircumflex ; G 172
+U 235 ; WX 509 ; N edieresis ; G 173
+U 236 ; WX 243 ; N igrave ; G 174
+U 237 ; WX 243 ; N iacute ; G 175
+U 238 ; WX 243 ; N icircumflex ; G 176
+U 239 ; WX 243 ; N idieresis ; G 177
+U 240 ; WX 538 ; N eth ; G 178
+U 241 ; WX 583 ; N ntilde ; G 179
+U 242 ; WX 551 ; N ograve ; G 180
+U 243 ; WX 551 ; N oacute ; G 181
+U 244 ; WX 551 ; N ocircumflex ; G 182
+U 245 ; WX 551 ; N otilde ; G 183
+U 246 ; WX 551 ; N odieresis ; G 184
+U 247 ; WX 589 ; N divide ; G 185
+U 248 ; WX 551 ; N oslash ; G 186
+U 249 ; WX 560 ; N ugrave ; G 187
+U 250 ; WX 560 ; N uacute ; G 188
+U 251 ; WX 560 ; N ucircumflex ; G 189
+U 252 ; WX 560 ; N udieresis ; G 190
+U 253 ; WX 500 ; N yacute ; G 191
+U 254 ; WX 569 ; N thorn ; G 192
+U 255 ; WX 500 ; N ydieresis ; G 193
+U 305 ; WX 243 ; N dotlessi ; G 194
+U 338 ; WX 976 ; N OE ; G 195
+U 339 ; WX 895 ; N oe ; G 196
+U 710 ; WX 398 ; N circumflex ; G 197
+U 730 ; WX 398 ; N ring ; G 198
+U 732 ; WX 398 ; N tilde ; G 199
+U 8211 ; WX 589 ; N endash ; G 200
+U 8212 ; WX 931 ; N emdash ; G 201
+U 8216 ; WX 252 ; N quoteleft ; G 202
+U 8217 ; WX 245 ; N quoteright ; G 203
+U 8218 ; WX 250 ; N quotesinglbase ; G 204
+U 8220 ; WX 429 ; N quotedblleft ; G 205
+U 8221 ; WX 423 ; N quotedblright ; G 206
+U 8222 ; WX 427 ; N quotedblbase ; G 207
+U 8226 ; WX 394 ; N bullet ; G 208
+U 8230 ; WX 855 ; N ellipsis ; G 209
+U 8249 ; WX 295 ; N guilsinglleft ; G 210
+U 8250 ; WX 295 ; N guilsinglright ; G 211
+U 8260 ; WX 444 ; N fraction ; G 212
+U 8308 ; WX 461 ; N foursuperior ; G 213
+U 8364 ; WX 618 ; N Euro ; G 214
+U 8482 ; WX 783 ; N trademark ; G 215
+U 8722 ; WX 619 ; N minus ; G 216
+EndCharMetrics
+StartKernData 
+StartKernPairs 5739
+
+
+KPX percent quotesingle -10
+KPX percent plus -10
+KPX percent three -10
+KPX percent five -10
+KPX percent eight -106
+KPX percent nine -18
+KPX percent colon -56
+KPX percent semicolon -46
+KPX percent equal -92
+KPX percent at -46
+KPX percent J -19
+KPX percent M -10
+KPX percent N -14
+KPX percent X -18
+KPX percent Y -9
+KPX percent Z -42
+KPX percent bracketleft -34
+KPX percent bracketright -45
+KPX percent exclamdown -19
+KPX percent registered -10
+KPX percent macron -10
+KPX percent degree -10
+KPX percent plusminus -10
+KPX percent guillemotright -9
+KPX percent onequarter -9
+KPX percent onehalf -9
+KPX percent threequarters -9
+KPX percent questiondown -45
+KPX percent Aacute -45
+KPX percent Acircumflex -10
+KPX percent Atilde -10
+KPX percent Ecircumflex -63
+KPX percent Edieresis -65
+KPX percent Iacute -63
+KPX percent Icircumflex -65
+KPX percent multiply -69
+
+KPX ampersand eight -18
+KPX ampersand less -18
+KPX ampersand equal -14
+KPX ampersand J -9
+KPX ampersand K -11
+KPX ampersand W -13
+KPX ampersand backslash -20
+KPX ampersand asciicircum -11
+KPX ampersand exclamdown -9
+
+KPX quotesingle quotesingle -14
+KPX quotesingle plus -14
+KPX quotesingle three -14
+KPX quotesingle five -14
+KPX quotesingle G -38
+KPX quotesingle H -34
+KPX quotesingle I -38
+KPX quotesingle J -12
+KPX quotesingle K -21
+KPX quotesingle N -11
+KPX quotesingle S -38
+KPX quotesingle T -11
+KPX quotesingle U -34
+KPX quotesingle V -12
+KPX quotesingle Y -24
+KPX quotesingle Z -26
+KPX quotesingle bracketleft -27
+KPX quotesingle bracketright -32
+KPX quotesingle n -28
+KPX quotesingle exclamdown -12
+KPX quotesingle copyright -38
+KPX quotesingle ordfeminine -38
+KPX quotesingle guillemotleft -38
+KPX quotesingle logicalnot -38
+KPX quotesingle degree 38
+KPX quotesingle twosuperior -16
+KPX quotesingle acute -38
+KPX quotesingle mu -38
+KPX quotesingle paragraph -38
+KPX quotesingle periodcentered -38
+KPX quotesingle cedilla -38
+KPX quotesingle ordmasculine -38
+KPX quotesingle guillemotright -24
+KPX quotesingle onequarter -24
+KPX quotesingle onehalf -24
+KPX quotesingle threequarters -24
+KPX quotesingle questiondown -32
+KPX quotesingle Aacute -32
+KPX quotesingle Atilde -14
+KPX quotesingle Adieresis -38
+KPX quotesingle Egrave -75
+KPX quotesingle Eacute -75
+KPX quotesingle Ograve -28
+
+KPX parenleft percent -11
+KPX parenleft eight -38
+KPX parenleft colon -10
+KPX parenleft less -41
+KPX parenleft equal -33
+KPX parenleft greater -18
+KPX parenleft A -22
+KPX parenleft E -10
+KPX parenleft F -9
+KPX parenleft K -9
+KPX parenleft L -9
+KPX parenleft O -9
+KPX parenleft P -11
+KPX parenleft T -9
+KPX parenleft V -10
+KPX parenleft backslash -15
+KPX parenleft asciicircum -11
+KPX parenleft a -28
+KPX parenleft cent -10
+KPX parenleft sterling -10
+KPX parenleft currency -10
+KPX parenleft yen -10
+KPX parenleft brokenbar -10
+KPX parenleft section -10
+KPX parenleft dieresis -10
+KPX parenleft Agrave -9
+KPX parenleft Igrave -38
+KPX parenleft Idieresis -38
+KPX parenleft Ntilde -38
+
+KPX parenright E -9
+KPX parenright G -16
+KPX parenright H -15
+KPX parenright I -16
+KPX parenright J -14
+KPX parenright K -12
+KPX parenright M -9
+KPX parenright N -13
+KPX parenright S -16
+KPX parenright T -11
+KPX parenright U -15
+KPX parenright V -11
+KPX parenright X -14
+KPX parenright Y -17
+KPX parenright Z -16
+KPX parenright bracketleft -16
+KPX parenright bracketright -16
+KPX parenright exclamdown -14
+KPX parenright cent -9
+KPX parenright sterling -9
+KPX parenright currency -9
+KPX parenright yen -9
+KPX parenright brokenbar -9
+KPX parenright section -9
+KPX parenright dieresis -9
+KPX parenright copyright -16
+KPX parenright ordfeminine -16
+KPX parenright guillemotleft -16
+KPX parenright logicalnot -16
+KPX parenright registered -9
+KPX parenright macron -9
+KPX parenright degree -9
+KPX parenright plusminus -9
+KPX parenright twosuperior -10
+KPX parenright acute -16
+KPX parenright mu -16
+KPX parenright paragraph -16
+KPX parenright periodcentered -16
+KPX parenright cedilla -16
+KPX parenright ordmasculine -16
+KPX parenright guillemotright -17
+KPX parenright onequarter -17
+KPX parenright onehalf -17
+KPX parenright threequarters -17
+KPX parenright questiondown -16
+KPX parenright Aacute -16
+KPX parenright Acircumflex -9
+KPX parenright Adieresis -16
+KPX parenright Egrave -27
+KPX parenright Eacute -27
+
+KPX asterisk percent -53
+KPX asterisk seven -10
+KPX asterisk E -64
+KPX asterisk G -17
+KPX asterisk H -17
+KPX asterisk I -17
+KPX asterisk J -21
+KPX asterisk K -22
+KPX asterisk M -9
+KPX asterisk N -12
+KPX asterisk Q -18
+KPX asterisk R -18
+KPX asterisk S -17
+KPX asterisk T -27
+KPX asterisk U -17
+KPX asterisk V -28
+KPX asterisk W -20
+KPX asterisk X -18
+KPX asterisk Y -22
+KPX asterisk Z -10
+KPX asterisk bracketleft -11
+KPX asterisk backslash -71
+KPX asterisk bracketright -10
+KPX asterisk asciicircum -68
+KPX asterisk exclamdown -21
+KPX asterisk cent -64
+KPX asterisk sterling -64
+KPX asterisk currency -64
+KPX asterisk yen -64
+KPX asterisk brokenbar -64
+KPX asterisk section -64
+KPX asterisk dieresis -64
+KPX asterisk copyright -17
+KPX asterisk ordfeminine -17
+KPX asterisk guillemotleft -17
+KPX asterisk logicalnot -17
+KPX asterisk registered -9
+KPX asterisk macron -9
+KPX asterisk degree -9
+KPX asterisk plusminus 17
+KPX asterisk twosuperior -14
+KPX asterisk threesuperior -18
+KPX asterisk acute -17
+KPX asterisk mu -17
+KPX asterisk paragraph -17
+KPX asterisk periodcentered -17
+KPX asterisk cedilla -17
+KPX asterisk ordmasculine -17
+KPX asterisk guillemotright -22
+KPX asterisk onequarter -22
+KPX asterisk onehalf -22
+KPX asterisk threequarters -22
+KPX asterisk questiondown -10
+KPX asterisk Aacute -10
+KPX asterisk Acircumflex -9
+KPX asterisk Adieresis -17
+KPX asterisk Igrave -134
+KPX asterisk Idieresis -134
+KPX asterisk Ntilde -134
+
+KPX plus equal -11
+KPX plus J -15
+KPX plus K -9
+KPX plus M -9
+KPX plus N -13
+KPX plus T -9
+KPX plus V -10
+KPX plus X -12
+KPX plus Y -10
+KPX plus Z -9
+KPX plus bracketleft -10
+KPX plus bracketright -11
+KPX plus exclamdown -15
+KPX plus registered -9
+KPX plus macron -9
+KPX plus degree -9
+KPX plus plusminus -9
+KPX plus guillemotright -10
+KPX plus onequarter -10
+KPX plus onehalf -10
+KPX plus threequarters -10
+KPX plus questiondown -11
+KPX plus Aacute -11
+KPX plus Acircumflex -9
+
+KPX comma E -14
+KPX comma F -14
+KPX comma G -18
+KPX comma H -17
+KPX comma I -18
+KPX comma J -9
+KPX comma K -22
+KPX comma L -14
+KPX comma N -11
+KPX comma O -14
+KPX comma S -18
+KPX comma T -14
+KPX comma U -17
+KPX comma V -14
+KPX comma W -14
+KPX comma X -9
+KPX comma Y -17
+KPX comma bracketleft -10
+KPX comma asciicircum -11
+KPX comma exclamdown -9
+KPX comma cent -14
+KPX comma sterling -14
+KPX comma currency -14
+KPX comma yen -14
+KPX comma brokenbar -14
+KPX comma section -14
+KPX comma dieresis -14
+KPX comma copyright -18
+KPX comma ordfeminine -18
+KPX comma guillemotleft -18
+KPX comma logicalnot -18
+KPX comma twosuperior -14
+KPX comma acute -18
+KPX comma mu -18
+KPX comma paragraph -18
+KPX comma periodcentered -18
+KPX comma cedilla -18
+KPX comma ordmasculine -18
+KPX comma guillemotright -17
+KPX comma onequarter -17
+KPX comma onehalf -17
+KPX comma threequarters -17
+KPX comma Agrave -14
+KPX comma Adieresis -18
+
+KPX hyphen E -14
+KPX hyphen F -14
+KPX hyphen G -18
+KPX hyphen H -17
+KPX hyphen I -18
+KPX hyphen J -9
+KPX hyphen K -22
+KPX hyphen L -14
+KPX hyphen N -11
+KPX hyphen O -14
+KPX hyphen S -18
+KPX hyphen T -14
+KPX hyphen U -17
+KPX hyphen V -14
+KPX hyphen W -14
+KPX hyphen X -9
+KPX hyphen Y -17
+KPX hyphen bracketleft -10
+KPX hyphen asciicircum -11
+KPX hyphen exclamdown -9
+KPX hyphen cent -14
+KPX hyphen sterling -14
+KPX hyphen currency -14
+KPX hyphen yen -14
+KPX hyphen brokenbar -14
+KPX hyphen section -14
+KPX hyphen dieresis -14
+KPX hyphen copyright -18
+KPX hyphen ordfeminine -18
+KPX hyphen guillemotleft -18
+KPX hyphen logicalnot -18
+KPX hyphen twosuperior -14
+KPX hyphen acute -18
+KPX hyphen mu -18
+KPX hyphen paragraph -18
+KPX hyphen periodcentered -18
+KPX hyphen cedilla -18
+KPX hyphen ordmasculine -18
+KPX hyphen guillemotright -17
+KPX hyphen onequarter -17
+KPX hyphen onehalf -17
+KPX hyphen threequarters -17
+KPX hyphen Agrave -14
+KPX hyphen Adieresis -18
+
+KPX period E -14
+KPX period F -14
+KPX period G -18
+KPX period H -17
+KPX period I -18
+KPX period J -9
+KPX period K -22
+KPX period L -14
+KPX period N -11
+KPX period O -14
+KPX period S -18
+KPX period T -14
+KPX period U -17
+KPX period V -14
+KPX period W -14
+KPX period X -9
+KPX period Y -17
+KPX period bracketleft -10
+KPX period asciicircum -11
+KPX period exclamdown -9
+KPX period cent -14
+KPX period sterling -14
+KPX period currency -14
+KPX period yen -14
+KPX period brokenbar -14
+KPX period section -14
+KPX period dieresis -14
+KPX period copyright -18
+KPX period ordfeminine -18
+KPX period guillemotleft -18
+KPX period logicalnot -18
+KPX period twosuperior -14
+KPX period acute -18
+KPX period mu -18
+KPX period paragraph -18
+KPX period periodcentered -18
+KPX period cedilla -18
+KPX period ordmasculine -18
+KPX period guillemotright -17
+KPX period onequarter -17
+KPX period onehalf -17
+KPX period threequarters -17
+KPX period Agrave -14
+KPX period Adieresis -18
+
+KPX slash quotesingle -45
+KPX slash plus -45
+KPX slash three -45
+KPX slash five -45
+KPX slash G -50
+KPX slash H -44
+KPX slash I -50
+KPX slash J -14
+KPX slash K -14
+KPX slash S -50
+KPX slash U -44
+KPX slash X -20
+KPX slash Y -24
+KPX slash Z -92
+KPX slash bracketleft -68
+KPX slash bracketright -96
+KPX slash exclamdown -14
+KPX slash copyright -50
+KPX slash ordfeminine -50
+KPX slash guillemotleft -50
+KPX slash logicalnot -50
+KPX slash plusminus 44
+KPX slash twosuperior -10
+KPX slash acute -50
+KPX slash mu -50
+KPX slash paragraph -50
+KPX slash periodcentered -50
+KPX slash cedilla -50
+KPX slash ordmasculine -50
+KPX slash guillemotright -24
+KPX slash onequarter -24
+KPX slash onehalf -24
+KPX slash threequarters -24
+KPX slash questiondown -96
+KPX slash Aacute -96
+KPX slash Atilde -45
+KPX slash Adieresis -50
+KPX slash Egrave -46
+KPX slash Eacute -46
+
+KPX zero quotesingle -30
+KPX zero plus -30
+KPX zero three -30
+KPX zero five -30
+KPX zero eight -161
+KPX zero nine -34
+KPX zero colon -129
+KPX zero semicolon -83
+KPX zero equal -162
+KPX zero at -71
+KPX zero G -12
+KPX zero H -10
+KPX zero I -12
+KPX zero J -26
+KPX zero M -13
+KPX zero N -17
+KPX zero Q -10
+KPX zero R -10
+KPX zero S -12
+KPX zero U -10
+KPX zero X -23
+KPX zero Y -11
+KPX zero Z -92
+KPX zero bracketleft -70
+KPX zero bracketright -103
+KPX zero n -21
+KPX zero p -32
+KPX zero y -123
+KPX zero exclamdown -26
+KPX zero copyright -12
+KPX zero ordfeminine -12
+KPX zero guillemotleft -12
+KPX zero logicalnot -12
+KPX zero registered -13
+KPX zero macron -13
+KPX zero degree -13
+KPX zero plusminus -13
+KPX zero threesuperior -10
+KPX zero acute -12
+KPX zero mu -12
+KPX zero paragraph -12
+KPX zero periodcentered -12
+KPX zero cedilla -12
+KPX zero ordmasculine -12
+KPX zero guillemotright -11
+KPX zero onequarter -11
+KPX zero onehalf -11
+KPX zero threequarters -11
+KPX zero questiondown -103
+KPX zero Aacute -103
+KPX zero Acircumflex -13
+KPX zero Atilde -30
+KPX zero Adieresis -12
+KPX zero Egrave -121
+KPX zero Eacute -121
+KPX zero Ecircumflex -154
+KPX zero Edieresis -155
+KPX zero Iacute -154
+KPX zero Icircumflex -155
+KPX zero Ograve -21
+KPX zero multiply -155
+
+KPX one E -14
+KPX one F -14
+KPX one G -18
+KPX one H -17
+KPX one I -18
+KPX one J -9
+KPX one K -22
+KPX one L -14
+KPX one N -11
+KPX one O -14
+KPX one S -18
+KPX one T -14
+KPX one U -17
+KPX one V -14
+KPX one W -14
+KPX one X -9
+KPX one Y -17
+KPX one bracketleft -10
+KPX one asciicircum -11
+KPX one exclamdown -9
+KPX one cent -14
+KPX one sterling -14
+KPX one currency -14
+KPX one yen -14
+KPX one brokenbar -14
+KPX one section -14
+KPX one dieresis -14
+KPX one copyright -18
+KPX one ordfeminine -18
+KPX one guillemotleft -18
+KPX one logicalnot -18
+KPX one twosuperior -14
+KPX one acute -18
+KPX one mu -18
+KPX one paragraph -18
+KPX one periodcentered -18
+KPX one cedilla -18
+KPX one ordmasculine -18
+KPX one guillemotright -17
+KPX one onequarter -17
+KPX one onehalf -17
+KPX one threequarters -17
+KPX one Agrave -14
+KPX one Adieresis -18
+
+KPX two E -14
+KPX two F -14
+KPX two G -18
+KPX two H -17
+KPX two I -18
+KPX two J -9
+KPX two K -22
+KPX two L -14
+KPX two N -11
+KPX two O -14
+KPX two S -18
+KPX two T -14
+KPX two U -17
+KPX two V -14
+KPX two W -14
+KPX two X -9
+KPX two Y -17
+KPX two bracketleft -10
+KPX two asciicircum -11
+KPX two exclamdown -9
+KPX two cent -14
+KPX two sterling -14
+KPX two currency -14
+KPX two yen -14
+KPX two brokenbar -14
+KPX two section -14
+KPX two dieresis -14
+KPX two copyright -18
+KPX two ordfeminine -18
+KPX two guillemotleft -18
+KPX two logicalnot -18
+KPX two twosuperior -14
+KPX two acute -18
+KPX two mu -18
+KPX two paragraph -18
+KPX two periodcentered -18
+KPX two cedilla -18
+KPX two ordmasculine -18
+KPX two guillemotright -17
+KPX two onequarter -17
+KPX two onehalf -17
+KPX two threequarters -17
+KPX two Agrave -14
+KPX two Adieresis -18
+
+KPX three eight -31
+KPX three less -37
+KPX three equal -28
+KPX three greater -14
+KPX three E -9
+KPX three F -9
+KPX three L -9
+KPX three O -9
+KPX three P -9
+KPX three T -10
+KPX three V -9
+KPX three backslash -14
+KPX three asciicircum -10
+KPX three a -24
+KPX three cent -9
+KPX three sterling -9
+KPX three currency -9
+KPX three yen -9
+KPX three brokenbar -9
+KPX three section -9
+KPX three dieresis -9
+KPX three Agrave -9
+KPX three Igrave -36
+KPX three Idieresis -36
+KPX three Ntilde -36
+
+KPX four percent -82
+KPX four less -32
+KPX four E -24
+KPX four G -28
+KPX four H -24
+KPX four I -28
+KPX four K -22
+KPX four S -28
+KPX four T -10
+KPX four U -24
+KPX four V -10
+KPX four W -11
+KPX four n -33
+KPX four cent -24
+KPX four sterling -24
+KPX four currency -24
+KPX four yen -24
+KPX four brokenbar -24
+KPX four section -24
+KPX four dieresis -24
+KPX four copyright -28
+KPX four ordfeminine -28
+KPX four guillemotleft -28
+KPX four logicalnot -28
+KPX four degree 46
+KPX four twosuperior -31
+KPX four acute -28
+KPX four mu -28
+KPX four paragraph -28
+KPX four periodcentered -28
+KPX four cedilla -28
+KPX four ordmasculine -28
+KPX four Adieresis -28
+KPX four Egrave -61
+KPX four Eacute -61
+KPX four Igrave -187
+KPX four Idieresis -187
+KPX four Ntilde -187
+KPX four Ograve -33
+
+KPX five eight -31
+KPX five less -37
+KPX five equal -28
+KPX five greater -14
+KPX five E -9
+KPX five F -9
+KPX five L -9
+KPX five O -9
+KPX five P -9
+KPX five T -10
+KPX five V -9
+KPX five backslash -14
+KPX five asciicircum -10
+KPX five a -24
+KPX five cent -9
+KPX five sterling -9
+KPX five currency -9
+KPX five yen -9
+KPX five brokenbar -9
+KPX five section -9
+KPX five dieresis -9
+KPX five Agrave -9
+KPX five Igrave -36
+KPX five Idieresis -36
+KPX five Ntilde -36
+
+KPX six eight -35
+KPX six colon -12
+KPX six semicolon -11
+KPX six equal -27
+KPX six E -9
+KPX six F -12
+KPX six G -17
+KPX six H -17
+KPX six I -17
+KPX six J -14
+KPX six K -19
+KPX six L -12
+KPX six M -11
+KPX six N -14
+KPX six O -12
+KPX six P -11
+KPX six S -17
+KPX six T -13
+KPX six U -17
+KPX six V -13
+KPX six W -14
+KPX six X -13
+KPX six Y -20
+KPX six Z -13
+KPX six bracketleft -16
+KPX six bracketright -13
+KPX six exclamdown -14
+KPX six cent -9
+KPX six sterling -9
+KPX six currency -9
+KPX six yen -9
+KPX six brokenbar -9
+KPX six section -9
+KPX six dieresis -9
+KPX six copyright -17
+KPX six ordfeminine -17
+KPX six guillemotleft -17
+KPX six logicalnot -17
+KPX six registered -11
+KPX six macron -11
+KPX six degree -11
+KPX six plusminus -11
+KPX six twosuperior -12
+KPX six acute -17
+KPX six mu -17
+KPX six paragraph -17
+KPX six periodcentered -17
+KPX six cedilla -17
+KPX six ordmasculine -17
+KPX six guillemotright -20
+KPX six onequarter -20
+KPX six onehalf -20
+KPX six threequarters -20
+KPX six questiondown -13
+KPX six Agrave -12
+KPX six Aacute -13
+KPX six Acircumflex -11
+KPX six Adieresis -17
+
+KPX seven J -33
+KPX seven K -12
+KPX seven M -15
+KPX seven N -19
+KPX seven Q -20
+KPX seven R -20
+KPX seven T -13
+KPX seven V -13
+KPX seven W -14
+KPX seven X -25
+KPX seven Y -12
+KPX seven Z -30
+KPX seven bracketleft -25
+KPX seven backslash -35
+KPX seven bracketright -33
+KPX seven asciicircum -16
+KPX seven exclamdown -33
+KPX seven registered -15
+KPX seven macron -15
+KPX seven degree -15
+KPX seven plusminus -15
+KPX seven threesuperior -20
+KPX seven guillemotright -12
+KPX seven onequarter -12
+KPX seven onehalf -12
+KPX seven threequarters -12
+KPX seven questiondown -33
+KPX seven Aacute -33
+KPX seven Acircumflex -15
+
+KPX eight dollar -35
+KPX eight percent -106
+KPX eight quotesingle -30
+KPX eight plus -30
+KPX eight three -30
+KPX eight five -30
+KPX eight E -153
+KPX eight G -149
+KPX eight H -148
+KPX eight I -149
+KPX eight J -58
+KPX eight K -157
+KPX eight M -19
+KPX eight N -26
+KPX eight Q -121
+KPX eight R -121
+KPX eight S -149
+KPX eight T -142
+KPX eight U -148
+KPX eight V -143
+KPX eight W -154
+KPX eight X -53
+KPX eight Y -141
+KPX eight Z -134
+KPX eight bracketleft -128
+KPX eight backslash -146
+KPX eight bracketright -135
+KPX eight asciicircum -145
+KPX eight n -112
+KPX eight p -30
+KPX eight braceright -101
+KPX eight exclamdown -58
+KPX eight cent -153
+KPX eight sterling -153
+KPX eight currency -153
+KPX eight yen -153
+KPX eight brokenbar -153
+KPX eight section -153
+KPX eight dieresis -153
+KPX eight copyright -149
+KPX eight ordfeminine -149
+KPX eight guillemotleft -149
+KPX eight logicalnot -149
+KPX eight registered -19
+KPX eight macron -19
+KPX eight degree 18
+KPX eight plusminus 74
+KPX eight twosuperior -14
+KPX eight threesuperior -121
+KPX eight acute -149
+KPX eight mu -149
+KPX eight paragraph -149
+KPX eight periodcentered -149
+KPX eight cedilla -149
+KPX eight ordmasculine -149
+KPX eight guillemotright -141
+KPX eight onequarter -141
+KPX eight onehalf -141
+KPX eight threequarters -141
+KPX eight questiondown -135
+KPX eight Aacute -135
+KPX eight Acircumflex -19
+KPX eight Atilde -30
+KPX eight Adieresis -149
+KPX eight Egrave -119
+KPX eight Eacute -119
+KPX eight Igrave -118
+KPX eight Idieresis -118
+KPX eight Ntilde -118
+KPX eight Ograve -112
+KPX eight Oacute -101
+
+KPX nine percent -18
+KPX nine E -21
+KPX nine F -16
+KPX nine G -18
+KPX nine H -17
+KPX nine I -18
+KPX nine K -26
+KPX nine L -16
+KPX nine N -9
+KPX nine O -16
+KPX nine S -18
+KPX nine T -25
+KPX nine U -17
+KPX nine V -25
+KPX nine W -22
+KPX nine Y -23
+KPX nine backslash -11
+KPX nine asciicircum -20
+KPX nine cent -21
+KPX nine sterling -21
+KPX nine currency -21
+KPX nine yen -21
+KPX nine brokenbar -21
+KPX nine section -21
+KPX nine dieresis -21
+KPX nine copyright -18
+KPX nine ordfeminine -18
+KPX nine guillemotleft -18
+KPX nine logicalnot -18
+KPX nine twosuperior -16
+KPX nine acute -18
+KPX nine mu -18
+KPX nine paragraph -18
+KPX nine periodcentered -18
+KPX nine cedilla -18
+KPX nine ordmasculine -18
+KPX nine guillemotright -23
+KPX nine onequarter -23
+KPX nine onehalf -23
+KPX nine threequarters -23
+KPX nine Agrave -16
+KPX nine Adieresis -18
+KPX nine Igrave -37
+KPX nine Idieresis -37
+KPX nine Ntilde -37
+
+KPX colon percent -55
+KPX colon E -80
+KPX colon G -88
+KPX colon H -84
+KPX colon I -88
+KPX colon J -9
+KPX colon K -88
+KPX colon P 18
+KPX colon S -88
+KPX colon T -57
+KPX colon U -84
+KPX colon V -58
+KPX colon W -64
+KPX colon Y -52
+KPX colon bracketleft -10
+KPX colon backslash -12
+KPX colon asciicircum -33
+KPX colon n -47
+KPX colon braceright -24
+KPX colon exclamdown -9
+KPX colon cent -80
+KPX colon sterling -80
+KPX colon currency -80
+KPX colon yen -80
+KPX colon brokenbar -80
+KPX colon section -80
+KPX colon dieresis -80
+KPX colon copyright -88
+KPX colon ordfeminine -88
+KPX colon guillemotleft -88
+KPX colon logicalnot -88
+KPX colon degree 21
+KPX colon plusminus 88
+KPX colon twosuperior -13
+KPX colon acute -88
+KPX colon mu -88
+KPX colon paragraph -88
+KPX colon periodcentered -88
+KPX colon cedilla -88
+KPX colon ordmasculine -88
+KPX colon guillemotright -52
+KPX colon onequarter -52
+KPX colon onehalf -52
+KPX colon threequarters -52
+KPX colon Adieresis -88
+KPX colon Egrave -56
+KPX colon Eacute -56
+KPX colon Igrave -103
+KPX colon Idieresis -103
+KPX colon Ntilde -103
+KPX colon Ograve -47
+KPX colon Oacute -24
+KPX colon multiply 23
+
+KPX semicolon percent -46
+KPX semicolon E -62
+KPX semicolon G -67
+KPX semicolon H -64
+KPX semicolon I -67
+KPX semicolon J -9
+KPX semicolon K -68
+KPX semicolon S -67
+KPX semicolon T -48
+KPX semicolon U -64
+KPX semicolon V -48
+KPX semicolon W -49
+KPX semicolon X -9
+KPX semicolon Y -44
+KPX semicolon bracketleft -9
+KPX semicolon backslash -9
+KPX semicolon asciicircum -27
+KPX semicolon n -37
+KPX semicolon exclamdown -9
+KPX semicolon cent -62
+KPX semicolon sterling -62
+KPX semicolon currency -62
+KPX semicolon yen -62
+KPX semicolon brokenbar -62
+KPX semicolon section -62
+KPX semicolon dieresis -62
+KPX semicolon copyright -67
+KPX semicolon ordfeminine -67
+KPX semicolon guillemotleft -67
+KPX semicolon logicalnot -67
+KPX semicolon degree 11
+KPX semicolon plusminus 60
+KPX semicolon twosuperior -17
+KPX semicolon acute -67
+KPX semicolon mu -67
+KPX semicolon paragraph -67
+KPX semicolon periodcentered -67
+KPX semicolon cedilla -67
+KPX semicolon ordmasculine -67
+KPX semicolon guillemotright -44
+KPX semicolon onequarter -44
+KPX semicolon onehalf -44
+KPX semicolon threequarters -44
+KPX semicolon Adieresis -67
+KPX semicolon Egrave -45
+KPX semicolon Eacute -45
+KPX semicolon Igrave -79
+KPX semicolon Idieresis -79
+KPX semicolon Ntilde -79
+KPX semicolon Ograve -37
+
+KPX less quotesingle -37
+KPX less plus -37
+KPX less three -37
+KPX less five -37
+KPX less G -44
+KPX less H -40
+KPX less I -44
+KPX less J -25
+KPX less K -19
+KPX less Q -12
+KPX less R -12
+KPX less S -44
+KPX less U -40
+KPX less X -24
+KPX less Y -35
+KPX less Z -63
+KPX less bracketleft -56
+KPX less bracketright -65
+KPX less n -25
+KPX less exclamdown -25
+KPX less copyright -44
+KPX less ordfeminine -44
+KPX less guillemotleft -44
+KPX less logicalnot -44
+KPX less plusminus 34
+KPX less twosuperior -12
+KPX less threesuperior -12
+KPX less acute -44
+KPX less mu -44
+KPX less paragraph -44
+KPX less periodcentered -44
+KPX less cedilla -44
+KPX less ordmasculine -44
+KPX less guillemotright -35
+KPX less onequarter -35
+KPX less onehalf -35
+KPX less threequarters -35
+KPX less questiondown -65
+KPX less Aacute -65
+KPX less Atilde -37
+KPX less Adieresis -44
+KPX less Egrave -50
+KPX less Eacute -50
+KPX less Ograve -25
+
+KPX equal dollar -29
+KPX equal percent -92
+KPX equal quotesingle -29
+KPX equal plus -29
+KPX equal three -29
+KPX equal five -29
+KPX equal E -143
+KPX equal G -145
+KPX equal H -141
+KPX equal I -145
+KPX equal J -27
+KPX equal K -146
+KPX equal N -12
+KPX equal P 35
+KPX equal Q -42
+KPX equal R -42
+KPX equal S -145
+KPX equal T -107
+KPX equal U -141
+KPX equal V -108
+KPX equal W -128
+KPX equal X -27
+KPX equal Y -103
+KPX equal Z -30
+KPX equal bracketleft -43
+KPX equal backslash -46
+KPX equal bracketright -29
+KPX equal asciicircum -84
+KPX equal n -95
+KPX equal p -24
+KPX equal braceright -60
+KPX equal exclamdown -27
+KPX equal cent -143
+KPX equal sterling -143
+KPX equal currency -143
+KPX equal yen -143
+KPX equal brokenbar -143
+KPX equal section -143
+KPX equal dieresis -143
+KPX equal copyright -145
+KPX equal ordfeminine -145
+KPX equal guillemotleft -145
+KPX equal logicalnot -145
+KPX equal plusminus 96
+KPX equal twosuperior -16
+KPX equal threesuperior -42
+KPX equal acute -145
+KPX equal mu -145
+KPX equal paragraph -145
+KPX equal periodcentered -145
+KPX equal cedilla -145
+KPX equal ordmasculine -145
+KPX equal guillemotright -103
+KPX equal onequarter -103
+KPX equal onehalf -103
+KPX equal threequarters -103
+KPX equal questiondown -29
+KPX equal Aacute -29
+KPX equal Atilde -29
+KPX equal Adieresis -145
+KPX equal Egrave -123
+KPX equal Eacute -123
+KPX equal Igrave -130
+KPX equal Idieresis -130
+KPX equal Ntilde -130
+KPX equal Ograve -95
+KPX equal Oacute -60
+KPX equal multiply 45
+
+KPX greater quotesingle -15
+KPX greater plus -15
+KPX greater three -15
+KPX greater five -15
+KPX greater G -35
+KPX greater H -33
+KPX greater I -35
+KPX greater J -27
+KPX greater K -20
+KPX greater M -10
+KPX greater N -14
+KPX greater Q -16
+KPX greater R -16
+KPX greater S -35
+KPX greater T -19
+KPX greater U -33
+KPX greater V -19
+KPX greater X -25
+KPX greater Y -33
+KPX greater Z -38
+KPX greater bracketleft -40
+KPX greater bracketright -38
+KPX greater n -36
+KPX greater exclamdown -27
+KPX greater copyright -35
+KPX greater ordfeminine -35
+KPX greater guillemotleft -35
+KPX greater logicalnot -35
+KPX greater registered -10
+KPX greater macron -10
+KPX greater degree -10
+KPX greater plusminus -10
+KPX greater twosuperior -13
+KPX greater threesuperior -16
+KPX greater acute -35
+KPX greater mu -35
+KPX greater paragraph -35
+KPX greater periodcentered -35
+KPX greater cedilla -35
+KPX greater ordmasculine -35
+KPX greater guillemotright -33
+KPX greater onequarter -33
+KPX greater onehalf -33
+KPX greater threequarters -33
+KPX greater questiondown -38
+KPX greater Aacute -38
+KPX greater Acircumflex -10
+KPX greater Atilde -15
+KPX greater Adieresis -35
+KPX greater Egrave -84
+KPX greater Eacute -84
+KPX greater Ograve -36
+
+KPX question quotesingle -22
+KPX question plus -22
+KPX question period 230
+KPX question three -22
+KPX question five -22
+KPX question E -30
+KPX question G -36
+KPX question H -36
+KPX question I -36
+KPX question S -36
+KPX question U -36
+KPX question V -30
+KPX question W -29
+KPX question Y -33
+KPX question Z -24
+KPX question bracketleft -27
+KPX question asciicircum -21
+KPX question cent -30
+KPX question sterling -30
+KPX question currency -30
+KPX question yen -30
+KPX question brokenbar -30
+KPX question section -30
+KPX question dieresis -30
+KPX question copyright -36
+KPX question ordfeminine -36
+KPX question guillemotleft -36
+KPX question logicalnot -36
+KPX question plusminus 42
+KPX question acute -36
+KPX question mu -36
+KPX question paragraph -36
+KPX question periodcentered -36
+KPX question cedilla -36
+KPX question ordmasculine -36
+KPX question guillemotright -33
+KPX question onequarter -33
+KPX question onehalf -33
+KPX question threequarters -33
+KPX question Atilde -22
+KPX question Adieresis -36
+
+KPX at eight -62
+KPX at colon -45
+KPX at semicolon -37
+KPX at equal -65
+KPX at Edieresis -57
+
+KPX E numbersign -28
+KPX E ampersand -20
+KPX E quotesingle -11
+KPX E parenleft -20
+KPX E parenright -20
+KPX E asterisk -20
+KPX E plus -11
+KPX E comma -20
+KPX E hyphen -20
+KPX E period -20
+KPX E slash -20
+KPX E zero -20
+KPX E one -20
+KPX E two -20
+KPX E three -11
+KPX E four -20
+KPX E five -11
+KPX E six -20
+KPX E seven -13
+KPX E eight -164
+KPX E nine -30
+KPX E colon -79
+KPX E semicolon -61
+KPX E equal -134
+KPX E greater -15
+KPX E at -35
+KPX E A -32
+KPX E a -35
+KPX E uni00A0 -20
+KPX E Atilde -11
+KPX E multiply -24
+
+KPX F numbersign -31
+KPX F ampersand -18
+KPX F parenleft -18
+KPX F parenright -18
+KPX F asterisk -18
+KPX F comma -18
+KPX F hyphen -18
+KPX F period -18
+KPX F slash -18
+KPX F zero -18
+KPX F one -18
+KPX F two -18
+KPX F four -18
+KPX F six -18
+KPX F seven -23
+KPX F eight -150
+KPX F nine -17
+KPX F colon -87
+KPX F semicolon -66
+KPX F less -41
+KPX F equal -145
+KPX F greater -29
+KPX F at -35
+KPX F A -36
+KPX F backslash -21
+KPX F a -43
+KPX F uni00A0 -18
+KPX F multiply -23
+
+KPX G quotesingle -13
+KPX G plus -13
+KPX G three -13
+KPX G five -13
+KPX G seven -16
+KPX G eight -203
+KPX G nine -9
+KPX G colon -40
+KPX G semicolon -28
+KPX G less -10
+KPX G equal -122
+KPX G A -20
+KPX G a -23
+KPX G Atilde -13
+KPX G Egrave -28
+KPX G Eacute -28
+
+KPX H ampersand -14
+KPX H quotesingle -9
+KPX H parenleft -14
+KPX H parenright -14
+KPX H asterisk -14
+KPX H plus -9
+KPX H comma -14
+KPX H hyphen -14
+KPX H period -14
+KPX H slash -14
+KPX H zero -14
+KPX H one -14
+KPX H two -14
+KPX H three -9
+KPX H four -14
+KPX H five -9
+KPX H six -14
+KPX H nine -16
+KPX H greater -11
+KPX H uni00A0 -14
+KPX H Atilde -9
+
+KPX I numbersign -23
+KPX I ampersand -13
+KPX I parenleft -13
+KPX I parenright -13
+KPX I asterisk -13
+KPX I comma -13
+KPX I hyphen -13
+KPX I period -13
+KPX I slash -13
+KPX I zero -13
+KPX I one -13
+KPX I two -13
+KPX I four -13
+KPX I six -13
+KPX I seven -12
+KPX I eight -166
+KPX I nine -15
+KPX I colon -73
+KPX I semicolon -53
+KPX I equal -155
+KPX I greater -15
+KPX I at -29
+KPX I A -30
+KPX I a -36
+KPX I uni00A0 -13
+KPX I multiply -20
+
+KPX J numbersign 18
+KPX J percent -31
+KPX J eight 44
+KPX J colon 55
+KPX J semicolon 33
+KPX J equal 72
+KPX J A 19
+KPX J G -9
+KPX J I -9
+KPX J S -9
+KPX J a 21
+KPX J n -21
+KPX J copyright -9
+KPX J ordfeminine -9
+KPX J guillemotleft -9
+KPX J logicalnot -9
+KPX J degree 25
+KPX J plusminus 101
+KPX J twosuperior -24
+KPX J acute -9
+KPX J mu -9
+KPX J paragraph -9
+KPX J periodcentered -9
+KPX J cedilla -9
+KPX J ordmasculine -9
+KPX J Adieresis -9
+KPX J Egrave -35
+KPX J Eacute -35
+KPX J Igrave -29
+KPX J Idieresis -29
+KPX J Ntilde -29
+KPX J Ograve -21
+KPX J multiply 48
+
+KPX K period 170
+KPX K eight -157
+KPX K colon -11
+KPX K semicolon -9
+KPX K equal -40
+KPX K greater -14
+KPX K twosuperior -9
+KPX K Egrave -29
+KPX K Eacute -29
+
+KPX L numbersign -28
+KPX L ampersand -19
+KPX L quotesingle -10
+KPX L parenleft -19
+KPX L parenright -19
+KPX L asterisk -19
+KPX L plus -10
+KPX L comma -19
+KPX L hyphen -19
+KPX L period -19
+KPX L slash -19
+KPX L zero -19
+KPX L one -19
+KPX L two -19
+KPX L three -10
+KPX L four -19
+KPX L five -10
+KPX L six -19
+KPX L seven -13
+KPX L eight -164
+KPX L nine -30
+KPX L colon -79
+KPX L semicolon -61
+KPX L equal -133
+KPX L greater -16
+KPX L at -35
+KPX L A -33
+KPX L a -36
+KPX L uni00A0 -19
+KPX L Atilde -10
+KPX L multiply -24
+
+KPX M ampersand -14
+KPX M quotesingle -9
+KPX M parenleft -14
+KPX M parenright -14
+KPX M asterisk -14
+KPX M plus -9
+KPX M comma -14
+KPX M hyphen -14
+KPX M period -14
+KPX M slash -14
+KPX M zero -14
+KPX M one -14
+KPX M two -14
+KPX M three -9
+KPX M four -14
+KPX M five -9
+KPX M six -14
+KPX M nine -14
+KPX M greater -11
+KPX M uni00A0 -14
+KPX M Atilde -9
+
+KPX N ampersand -14
+KPX N quotesingle -9
+KPX N parenleft -14
+KPX N parenright -14
+KPX N asterisk -14
+KPX N plus -9
+KPX N comma -14
+KPX N hyphen -14
+KPX N period 127
+KPX N slash -14
+KPX N zero -14
+KPX N one -14
+KPX N two -14
+KPX N three -9
+KPX N four -14
+KPX N five -9
+KPX N six -14
+KPX N nine -14
+KPX N greater -10
+KPX N uni00A0 -14
+KPX N Atilde -9
+
+KPX O quotesingle -13
+KPX O plus -13
+KPX O three -13
+KPX O five -13
+KPX O eight -139
+KPX O nine -11
+KPX O colon -18
+KPX O semicolon -13
+KPX O equal -57
+KPX O G -15
+KPX O H -12
+KPX O I -15
+KPX O S -15
+KPX O U -12
+KPX O copyright -15
+KPX O ordfeminine -15
+KPX O guillemotleft -15
+KPX O logicalnot -15
+KPX O twosuperior -14
+KPX O acute -15
+KPX O mu -15
+KPX O paragraph -15
+KPX O periodcentered -15
+KPX O cedilla -15
+KPX O ordmasculine -15
+KPX O Atilde -13
+KPX O Adieresis -15
+KPX O Egrave -29
+KPX O Eacute -29
+
+KPX P ampersand -15
+KPX P quotesingle -12
+KPX P parenleft -15
+KPX P parenright -15
+KPX P asterisk -15
+KPX P plus -12
+KPX P comma -15
+KPX P hyphen -15
+KPX P period -15
+KPX P slash -15
+KPX P zero -15
+KPX P one -15
+KPX P two -15
+KPX P three -12
+KPX P four -15
+KPX P five -12
+KPX P six -15
+KPX P seven -9
+KPX P nine -20
+KPX P semicolon -9
+KPX P greater -15
+KPX P y -115
+KPX P uni00A0 -15
+KPX P Atilde -12
+
+KPX Q numbersign -28
+KPX Q ampersand -19
+KPX Q quotesingle -10
+KPX Q parenleft -19
+KPX Q parenright -19
+KPX Q asterisk -19
+KPX Q plus -10
+KPX Q comma -19
+KPX Q hyphen -19
+KPX Q period -19
+KPX Q slash -19
+KPX Q zero -19
+KPX Q one -19
+KPX Q two -19
+KPX Q three -10
+KPX Q four -19
+KPX Q five -10
+KPX Q six -19
+KPX Q seven -13
+KPX Q eight -164
+KPX Q nine -30
+KPX Q colon -79
+KPX Q semicolon -61
+KPX Q equal -133
+KPX Q greater -16
+KPX Q at -35
+KPX Q A -33
+KPX Q a -36
+KPX Q uni00A0 -19
+KPX Q Atilde -10
+KPX Q multiply -24
+
+KPX R numbersign -28
+KPX R ampersand -19
+KPX R quotesingle -10
+KPX R parenleft -19
+KPX R parenright -19
+KPX R asterisk -19
+KPX R plus -10
+KPX R comma -19
+KPX R hyphen -19
+KPX R period -19
+KPX R slash -19
+KPX R zero -19
+KPX R one -19
+KPX R two -19
+KPX R three -10
+KPX R four -19
+KPX R five -10
+KPX R six -19
+KPX R seven -13
+KPX R eight -164
+KPX R nine -30
+KPX R colon -79
+KPX R semicolon -61
+KPX R equal -133
+KPX R greater -16
+KPX R at -35
+KPX R A -33
+KPX R a -36
+KPX R uni00A0 -19
+KPX R Atilde -10
+KPX R multiply -24
+
+KPX S numbersign -31
+KPX S ampersand -18
+KPX S parenleft -18
+KPX S parenright -18
+KPX S asterisk -18
+KPX S comma -18
+KPX S hyphen -18
+KPX S period -18
+KPX S slash -18
+KPX S zero -18
+KPX S one -18
+KPX S two -18
+KPX S four -18
+KPX S six -18
+KPX S seven -23
+KPX S eight -150
+KPX S nine -17
+KPX S colon -87
+KPX S semicolon -66
+KPX S less -41
+KPX S equal -145
+KPX S greater -29
+KPX S at -35
+KPX S A -36
+KPX S backslash -21
+KPX S a -43
+KPX S uni00A0 -18
+KPX S multiply -23
+
+KPX T numbersign -30
+KPX T ampersand -17
+KPX T parenleft -17
+KPX T parenright -17
+KPX T asterisk -17
+KPX T comma -17
+KPX T hyphen -17
+KPX T period -17
+KPX T slash -17
+KPX T zero -17
+KPX T one -17
+KPX T two -17
+KPX T four -17
+KPX T six -17
+KPX T seven -21
+KPX T eight -149
+KPX T nine -18
+KPX T colon -84
+KPX T semicolon -65
+KPX T less -39
+KPX T equal -142
+KPX T greater -28
+KPX T at -34
+KPX T A -37
+KPX T backslash -19
+KPX T a -44
+KPX T uni00A0 -17
+KPX T multiply -22
+
+KPX U numbersign -20
+KPX U ampersand -14
+KPX U quotesingle -9
+KPX U parenleft -14
+KPX U parenright -14
+KPX U asterisk -14
+KPX U plus -9
+KPX U comma -14
+KPX U hyphen -14
+KPX U period -14
+KPX U slash -14
+KPX U zero -14
+KPX U one -14
+KPX U two -14
+KPX U three -9
+KPX U four -14
+KPX U five -9
+KPX U six -14
+KPX U seven -10
+KPX U eight -144
+KPX U nine -25
+KPX U colon -60
+KPX U semicolon -48
+KPX U equal -109
+KPX U greater -20
+KPX U at -20
+KPX U uni00A0 -14
+KPX U Atilde -9
+KPX U multiply -16
+
+KPX V percent -86
+KPX V eight -149
+KPX V less -80
+KPX V equal -26
+KPX V greater -90
+KPX V A -26
+KPX V G -15
+KPX V H -11
+KPX V I -15
+KPX V K -8
+KPX V S -15
+KPX V U -11
+KPX V a -29
+KPX V n -37
+KPX V copyright -15
+KPX V ordfeminine -15
+KPX V guillemotleft -15
+KPX V logicalnot -15
+KPX V twosuperior -65
+KPX V acute -15
+KPX V mu -15
+KPX V paragraph -15
+KPX V periodcentered -15
+KPX V cedilla -15
+KPX V ordmasculine -15
+KPX V Adieresis -15
+KPX V Egrave -70
+KPX V Eacute -70
+KPX V Igrave -67
+KPX V Idieresis -67
+KPX V Ntilde -67
+KPX V Ograve -37
+
+KPX W ampersand -13
+KPX W parenleft -13
+KPX W parenright -13
+KPX W asterisk -13
+KPX W comma -13
+KPX W hyphen -13
+KPX W period -13
+KPX W slash -13
+KPX W zero -13
+KPX W one -13
+KPX W two -13
+KPX W four -13
+KPX W six -13
+KPX W eight -151
+KPX W nine -17
+KPX W colon -49
+KPX W semicolon -38
+KPX W less -10
+KPX W equal -98
+KPX W greater -10
+KPX W A -30
+KPX W a -32
+KPX W uni00A0 -13
+KPX W multiply -18
+
+KPX X eight -90
+KPX X colon -13
+KPX X semicolon -10
+KPX X equal -36
+KPX X Egrave -23
+KPX X Eacute -23
+
+KPX Y numbersign -20
+KPX Y ampersand -14
+KPX Y quotesingle -10
+KPX Y parenleft -14
+KPX Y parenright -14
+KPX Y asterisk -14
+KPX Y plus -10
+KPX Y comma -14
+KPX Y hyphen -14
+KPX Y period -14
+KPX Y slash -14
+KPX Y zero -14
+KPX Y one -14
+KPX Y two -14
+KPX Y three -10
+KPX Y four -14
+KPX Y five -10
+KPX Y six -14
+KPX Y seven -10
+KPX Y eight -147
+KPX Y nine -25
+KPX Y colon -64
+KPX Y semicolon -52
+KPX Y equal -115
+KPX Y greater -18
+KPX Y at -22
+KPX Y A -29
+KPX Y a -31
+KPX Y uni00A0 -14
+KPX Y Atilde -10
+KPX Y multiply -17
+
+KPX Z percent -43
+KPX Z eight -135
+KPX Z less -65
+KPX Z equal -29
+KPX Z greater -82
+KPX Z A -24
+KPX Z a -28
+KPX Z twosuperior -13
+KPX Z Egrave -17
+KPX Z Eacute -17
+KPX Z Igrave -47
+KPX Z Idieresis -47
+KPX Z Ntilde -47
+
+KPX bracketleft percent -33
+KPX bracketleft ampersand -10
+KPX bracketleft parenleft -10
+KPX bracketleft parenright -10
+KPX bracketleft asterisk -10
+KPX bracketleft comma -10
+KPX bracketleft hyphen -10
+KPX bracketleft period -10
+KPX bracketleft slash -10
+KPX bracketleft zero -10
+KPX bracketleft one -10
+KPX bracketleft two -10
+KPX bracketleft four -10
+KPX bracketleft six -10
+KPX bracketleft eight -128
+KPX bracketleft colon -11
+KPX bracketleft semicolon -9
+KPX bracketleft less -54
+KPX bracketleft equal -42
+KPX bracketleft greater -68
+KPX bracketleft A -28
+KPX bracketleft a -31
+KPX bracketleft uni00A0 -10
+KPX bracketleft twosuperior -8
+KPX bracketleft Igrave -33
+KPX bracketleft Idieresis -33
+KPX bracketleft Ntilde -33
+
+KPX backslash quotesingle -12
+KPX backslash plus -12
+KPX backslash three -12
+KPX backslash five -12
+KPX backslash eight -146
+KPX backslash colon -11
+KPX backslash equal -41
+KPX backslash G -22
+KPX backslash H -18
+KPX backslash I -22
+KPX backslash K -9
+KPX backslash S -22
+KPX backslash U -18
+KPX backslash n -27
+KPX backslash copyright -22
+KPX backslash ordfeminine -22
+KPX backslash guillemotleft -22
+KPX backslash logicalnot -22
+KPX backslash twosuperior -20
+KPX backslash acute -22
+KPX backslash mu -22
+KPX backslash paragraph -22
+KPX backslash periodcentered -22
+KPX backslash cedilla -22
+KPX backslash ordmasculine -22
+KPX backslash Atilde -12
+KPX backslash Adieresis -22
+KPX backslash Egrave -41
+KPX backslash Eacute -41
+KPX backslash Ograve -27
+
+KPX bracketright percent -44
+KPX bracketright eight -135
+KPX bracketright less -65
+KPX bracketright equal -29
+KPX bracketright greater -82
+KPX bracketright A -23
+KPX bracketright a -26
+KPX bracketright twosuperior -13
+KPX bracketright Egrave -17
+KPX bracketright Eacute -17
+KPX bracketright Igrave -47
+KPX bracketright Idieresis -47
+KPX bracketright Ntilde -47
+
+KPX asciicircum ampersand -11
+KPX asciicircum parenleft -11
+KPX asciicircum parenright -11
+KPX asciicircum asterisk -11
+KPX asciicircum comma -11
+KPX asciicircum hyphen -11
+KPX asciicircum period -11
+KPX asciicircum slash -11
+KPX asciicircum zero -11
+KPX asciicircum one -11
+KPX asciicircum two -11
+KPX asciicircum four -11
+KPX asciicircum six -11
+KPX asciicircum eight -150
+KPX asciicircum nine -18
+KPX asciicircum colon -29
+KPX asciicircum semicolon -24
+KPX asciicircum equal -76
+KPX asciicircum A -20
+KPX asciicircum a -20
+KPX asciicircum n -20
+KPX asciicircum uni00A0 -11
+KPX asciicircum Egrave -37
+KPX asciicircum Eacute -37
+KPX asciicircum Ograve -20
+
+KPX underscore quotesingle -27
+KPX underscore plus -27
+KPX underscore period 232
+KPX underscore three -27
+KPX underscore five -27
+KPX underscore E -32
+KPX underscore G -44
+KPX underscore H -42
+KPX underscore I -44
+KPX underscore Q -20
+KPX underscore R -20
+KPX underscore S -44
+KPX underscore U -42
+KPX underscore V -32
+KPX underscore W -32
+KPX underscore Y -38
+KPX underscore Z -28
+KPX underscore bracketleft -31
+KPX underscore asciicircum -20
+KPX underscore underscore -23
+KPX underscore cent -32
+KPX underscore sterling -32
+KPX underscore currency -32
+KPX underscore yen -32
+KPX underscore brokenbar -32
+KPX underscore section -32
+KPX underscore dieresis -32
+KPX underscore copyright -44
+KPX underscore ordfeminine -44
+KPX underscore guillemotleft -44
+KPX underscore logicalnot -44
+KPX underscore plusminus 47
+KPX underscore threesuperior -20
+KPX underscore acute -44
+KPX underscore mu -44
+KPX underscore paragraph -44
+KPX underscore periodcentered -44
+KPX underscore cedilla -44
+KPX underscore ordmasculine -44
+KPX underscore guillemotright -38
+KPX underscore onequarter -38
+KPX underscore onehalf -38
+KPX underscore threequarters -38
+KPX underscore Atilde -27
+KPX underscore Adieresis -44
+
+KPX grave period 131
+
+KPX a a -23
+
+KPX n eight -102
+KPX n colon -26
+KPX n equal -61
+
+KPX p eight -32
+KPX p equal -27
+
+
+KPX y P -115
+
+KPX braceright seven -27
+KPX braceright eight -112
+KPX braceright colon -47
+KPX braceright semicolon -38
+KPX braceright less -25
+KPX braceright equal -95
+KPX braceright greater -25
+KPX braceright backslash -27
+
+KPX uni00A0 percent -39
+KPX uni00A0 eight -27
+KPX uni00A0 less -66
+KPX uni00A0 equal -10
+KPX uni00A0 greater -31
+KPX uni00A0 E -14
+KPX uni00A0 a -20
+KPX uni00A0 Igrave -137
+KPX uni00A0 Idieresis -137
+KPX uni00A0 Ntilde -137
+
+KPX exclamdown J -15
+KPX exclamdown N -10
+KPX exclamdown X -9
+KPX exclamdown Z -22
+KPX exclamdown bracketleft -16
+KPX exclamdown bracketright -24
+KPX exclamdown exclamdown -15
+KPX exclamdown Ecircumflex -20
+KPX exclamdown Edieresis -18
+KPX exclamdown Iacute -20
+KPX exclamdown Icircumflex -18
+
+KPX cent numbersign -28
+KPX cent ampersand -20
+KPX cent quotesingle -11
+KPX cent parenleft -20
+KPX cent parenright -20
+KPX cent asterisk -20
+KPX cent plus -11
+KPX cent comma -20
+KPX cent hyphen -20
+KPX cent period -20
+KPX cent slash -20
+KPX cent zero -20
+KPX cent one -20
+KPX cent two -20
+KPX cent three -11
+KPX cent four -20
+KPX cent five -11
+KPX cent six -20
+KPX cent at -35
+KPX cent A -32
+KPX cent a -35
+KPX cent uni00A0 -20
+KPX cent Atilde -11
+KPX cent multiply -24
+
+KPX sterling numbersign -28
+KPX sterling ampersand -20
+KPX sterling quotesingle -11
+KPX sterling parenleft -20
+KPX sterling parenright -20
+KPX sterling asterisk -20
+KPX sterling plus -11
+KPX sterling comma -20
+KPX sterling hyphen -20
+KPX sterling period -20
+KPX sterling slash -20
+KPX sterling zero -20
+KPX sterling one -20
+KPX sterling two -20
+KPX sterling three -11
+KPX sterling four -20
+KPX sterling five -11
+KPX sterling six -20
+KPX sterling at -35
+KPX sterling A -32
+KPX sterling a -35
+KPX sterling uni00A0 -20
+KPX sterling Atilde -11
+KPX sterling multiply -24
+
+KPX currency numbersign -28
+KPX currency ampersand -20
+KPX currency quotesingle -11
+KPX currency parenleft -20
+KPX currency parenright -20
+KPX currency asterisk -20
+KPX currency plus -11
+KPX currency comma -20
+KPX currency hyphen -20
+KPX currency period -20
+KPX currency slash -20
+KPX currency zero -20
+KPX currency one -20
+KPX currency two -20
+KPX currency three -11
+KPX currency four -20
+KPX currency five -11
+KPX currency six -20
+KPX currency at -35
+KPX currency A -32
+KPX currency a -35
+KPX currency uni00A0 -20
+KPX currency Atilde -11
+KPX currency multiply -24
+
+KPX yen numbersign -28
+KPX yen ampersand -20
+KPX yen quotesingle -11
+KPX yen parenleft -20
+KPX yen parenright -20
+KPX yen asterisk -20
+KPX yen plus -11
+KPX yen comma -20
+KPX yen hyphen -20
+KPX yen period -20
+KPX yen slash -20
+KPX yen zero -20
+KPX yen one -20
+KPX yen two -20
+KPX yen three -11
+KPX yen four -20
+KPX yen five -11
+KPX yen six -20
+KPX yen at -35
+KPX yen A -32
+KPX yen a -35
+KPX yen uni00A0 -20
+KPX yen Atilde -11
+KPX yen multiply -24
+
+KPX brokenbar numbersign -28
+KPX brokenbar ampersand -20
+KPX brokenbar quotesingle -11
+KPX brokenbar parenleft -20
+KPX brokenbar parenright -20
+KPX brokenbar asterisk -20
+KPX brokenbar plus -11
+KPX brokenbar comma -20
+KPX brokenbar hyphen -20
+KPX brokenbar period -20
+KPX brokenbar slash -20
+KPX brokenbar zero -20
+KPX brokenbar one -20
+KPX brokenbar two -20
+KPX brokenbar three -11
+KPX brokenbar four -20
+KPX brokenbar five -11
+KPX brokenbar six -20
+KPX brokenbar at -35
+KPX brokenbar A -32
+KPX brokenbar a -35
+KPX brokenbar uni00A0 -20
+KPX brokenbar Atilde -11
+KPX brokenbar multiply -24
+
+KPX section numbersign -28
+KPX section ampersand -20
+KPX section quotesingle -11
+KPX section parenleft -20
+KPX section parenright -20
+KPX section asterisk -20
+KPX section plus -11
+KPX section comma -20
+KPX section hyphen -20
+KPX section period -20
+KPX section slash -20
+KPX section zero -20
+KPX section one -20
+KPX section two -20
+KPX section three -11
+KPX section four -20
+KPX section five -11
+KPX section six -20
+KPX section at -35
+KPX section A -32
+KPX section a -35
+KPX section uni00A0 -20
+KPX section Atilde -11
+KPX section multiply -24
+
+KPX dieresis numbersign -23
+KPX dieresis ampersand -13
+KPX dieresis parenleft -13
+KPX dieresis parenright -13
+KPX dieresis asterisk -13
+KPX dieresis comma -13
+KPX dieresis hyphen -13
+KPX dieresis period -13
+KPX dieresis slash -13
+KPX dieresis zero -13
+KPX dieresis one -13
+KPX dieresis two -13
+KPX dieresis four -13
+KPX dieresis six -13
+KPX dieresis at -29
+KPX dieresis A -30
+KPX dieresis a -36
+KPX dieresis uni00A0 -13
+KPX dieresis multiply -20
+
+KPX copyright quotesingle -13
+KPX copyright plus -13
+KPX copyright three -13
+KPX copyright five -13
+KPX copyright A -20
+KPX copyright a -23
+KPX copyright Atilde -13
+KPX copyright Egrave -28
+KPX copyright Eacute -28
+
+KPX ordfeminine numbersign -23
+KPX ordfeminine ampersand -13
+KPX ordfeminine parenleft -13
+KPX ordfeminine parenright -13
+KPX ordfeminine asterisk -13
+KPX ordfeminine comma -13
+KPX ordfeminine hyphen -13
+KPX ordfeminine period -13
+KPX ordfeminine slash -13
+KPX ordfeminine zero -13
+KPX ordfeminine one -13
+KPX ordfeminine two -13
+KPX ordfeminine four -13
+KPX ordfeminine six -13
+KPX ordfeminine at -29
+KPX ordfeminine A -30
+KPX ordfeminine a -36
+KPX ordfeminine uni00A0 -13
+KPX ordfeminine multiply -20
+
+KPX guillemotleft numbersign -23
+KPX guillemotleft ampersand -13
+KPX guillemotleft parenleft -13
+KPX guillemotleft parenright -13
+KPX guillemotleft asterisk -13
+KPX guillemotleft comma -13
+KPX guillemotleft hyphen -13
+KPX guillemotleft period -13
+KPX guillemotleft slash -13
+KPX guillemotleft zero -13
+KPX guillemotleft one -13
+KPX guillemotleft two -13
+KPX guillemotleft four -13
+KPX guillemotleft six -13
+KPX guillemotleft at -29
+KPX guillemotleft A -30
+KPX guillemotleft a -36
+KPX guillemotleft uni00A0 -13
+KPX guillemotleft multiply -20
+
+KPX logicalnot numbersign -23
+KPX logicalnot ampersand -13
+KPX logicalnot parenleft -13
+KPX logicalnot parenright -13
+KPX logicalnot asterisk -13
+KPX logicalnot comma -13
+KPX logicalnot hyphen -13
+KPX logicalnot period -13
+KPX logicalnot slash -13
+KPX logicalnot zero -13
+KPX logicalnot one -13
+KPX logicalnot two -13
+KPX logicalnot four -13
+KPX logicalnot six -13
+KPX logicalnot at -29
+KPX logicalnot A -30
+KPX logicalnot a -36
+KPX logicalnot uni00A0 -13
+KPX logicalnot multiply -20
+
+KPX registered ampersand -14
+KPX registered quotesingle -9
+KPX registered parenleft -14
+KPX registered parenright -14
+KPX registered asterisk -14
+KPX registered plus -9
+KPX registered comma -14
+KPX registered hyphen -14
+KPX registered period -14
+KPX registered slash -14
+KPX registered zero -14
+KPX registered one -14
+KPX registered two -14
+KPX registered three -9
+KPX registered four -14
+KPX registered five -9
+KPX registered six -14
+KPX registered uni00A0 -14
+KPX registered Atilde -9
+
+KPX macron ampersand -14
+KPX macron quotesingle -9
+KPX macron parenleft -14
+KPX macron parenright -14
+KPX macron asterisk -14
+KPX macron plus -9
+KPX macron comma -14
+KPX macron hyphen -14
+KPX macron period -14
+KPX macron slash -14
+KPX macron zero -14
+KPX macron one -14
+KPX macron two -14
+KPX macron three -9
+KPX macron four -14
+KPX macron five -9
+KPX macron six -14
+KPX macron uni00A0 -14
+KPX macron Atilde -9
+
+KPX degree ampersand -14
+KPX degree quotesingle -9
+KPX degree parenleft -14
+KPX degree parenright -14
+KPX degree asterisk -14
+KPX degree plus -9
+KPX degree comma -14
+KPX degree hyphen -14
+KPX degree period -14
+KPX degree slash -14
+KPX degree zero -14
+KPX degree one -14
+KPX degree two -14
+KPX degree three -9
+KPX degree four -14
+KPX degree five -9
+KPX degree six -14
+KPX degree uni00A0 -14
+KPX degree Atilde -9
+
+KPX plusminus numbersign 46
+KPX plusminus ampersand -14
+KPX plusminus quotesingle -9
+KPX plusminus parenleft -14
+KPX plusminus parenright -14
+KPX plusminus asterisk -14
+KPX plusminus plus -9
+KPX plusminus comma -14
+KPX plusminus hyphen -14
+KPX plusminus period -14
+KPX plusminus slash -14
+KPX plusminus zero -14
+KPX plusminus one -14
+KPX plusminus two -14
+KPX plusminus three -9
+KPX plusminus four -14
+KPX plusminus five -9
+KPX plusminus six -14
+KPX plusminus at 27
+KPX plusminus A 40
+KPX plusminus P 51
+KPX plusminus a 45
+KPX plusminus uni00A0 -14
+KPX plusminus Atilde -9
+KPX plusminus multiply 60
+
+KPX twosuperior P -8
+KPX twosuperior backslash -12
+
+KPX threesuperior numbersign -28
+KPX threesuperior ampersand -19
+KPX threesuperior quotesingle -10
+KPX threesuperior parenleft -19
+KPX threesuperior parenright -19
+KPX threesuperior asterisk -19
+KPX threesuperior plus -10
+KPX threesuperior comma -19
+KPX threesuperior hyphen -19
+KPX threesuperior period -19
+KPX threesuperior slash -19
+KPX threesuperior zero -19
+KPX threesuperior one -19
+KPX threesuperior two -19
+KPX threesuperior three -10
+KPX threesuperior four -19
+KPX threesuperior five -10
+KPX threesuperior six -19
+KPX threesuperior seven -13
+KPX threesuperior eight -164
+KPX threesuperior nine -30
+KPX threesuperior colon -79
+KPX threesuperior semicolon -61
+KPX threesuperior equal -133
+KPX threesuperior greater -16
+KPX threesuperior at -35
+KPX threesuperior A -33
+KPX threesuperior a -36
+KPX threesuperior uni00A0 -19
+KPX threesuperior Atilde -10
+KPX threesuperior multiply -24
+
+KPX acute numbersign -31
+KPX acute ampersand -18
+KPX acute parenleft -18
+KPX acute parenright -18
+KPX acute asterisk -18
+KPX acute comma -18
+KPX acute hyphen -18
+KPX acute period -18
+KPX acute slash -18
+KPX acute zero -18
+KPX acute one -18
+KPX acute two -18
+KPX acute four -18
+KPX acute six -18
+KPX acute seven -23
+KPX acute eight -150
+KPX acute nine -17
+KPX acute colon -87
+KPX acute semicolon -66
+KPX acute less -41
+KPX acute equal -145
+KPX acute greater -29
+KPX acute at -35
+KPX acute A -36
+KPX acute backslash -21
+KPX acute a -43
+KPX acute uni00A0 -18
+KPX acute multiply -23
+
+KPX mu numbersign -31
+KPX mu ampersand -18
+KPX mu parenleft -18
+KPX mu parenright -18
+KPX mu asterisk -18
+KPX mu comma -18
+KPX mu hyphen -18
+KPX mu period -18
+KPX mu slash -18
+KPX mu zero -18
+KPX mu one -18
+KPX mu two -18
+KPX mu four -18
+KPX mu six -18
+KPX mu seven -23
+KPX mu eight -150
+KPX mu nine -17
+KPX mu colon -87
+KPX mu semicolon -66
+KPX mu less -41
+KPX mu equal -145
+KPX mu greater -29
+KPX mu at -35
+KPX mu A -36
+KPX mu backslash -21
+KPX mu a -43
+KPX mu uni00A0 -18
+KPX mu multiply -23
+
+KPX paragraph numbersign -31
+KPX paragraph ampersand -18
+KPX paragraph parenleft -18
+KPX paragraph parenright -18
+KPX paragraph asterisk -18
+KPX paragraph comma -18
+KPX paragraph hyphen -18
+KPX paragraph period -18
+KPX paragraph slash -18
+KPX paragraph zero -18
+KPX paragraph one -18
+KPX paragraph two -18
+KPX paragraph four -18
+KPX paragraph six -18
+KPX paragraph seven -23
+KPX paragraph eight -150
+KPX paragraph nine -17
+KPX paragraph colon -87
+KPX paragraph semicolon -66
+KPX paragraph less -41
+KPX paragraph equal -145
+KPX paragraph greater -29
+KPX paragraph at -35
+KPX paragraph A -36
+KPX paragraph backslash -21
+KPX paragraph a -43
+KPX paragraph uni00A0 -18
+KPX paragraph multiply -23
+
+KPX periodcentered numbersign -31
+KPX periodcentered ampersand -18
+KPX periodcentered parenleft -18
+KPX periodcentered parenright -18
+KPX periodcentered asterisk -18
+KPX periodcentered comma -18
+KPX periodcentered hyphen -18
+KPX periodcentered period -18
+KPX periodcentered slash -18
+KPX periodcentered zero -18
+KPX periodcentered one -18
+KPX periodcentered two -18
+KPX periodcentered four -18
+KPX periodcentered six -18
+KPX periodcentered seven -23
+KPX periodcentered eight -150
+KPX periodcentered nine -17
+KPX periodcentered colon -87
+KPX periodcentered semicolon -66
+KPX periodcentered less -41
+KPX periodcentered equal -145
+KPX periodcentered greater -29
+KPX periodcentered at -35
+KPX periodcentered A -36
+KPX periodcentered backslash -21
+KPX periodcentered a -43
+KPX periodcentered uni00A0 -18
+KPX periodcentered multiply -23
+
+KPX cedilla numbersign -31
+KPX cedilla ampersand -18
+KPX cedilla parenleft -18
+KPX cedilla parenright -18
+KPX cedilla asterisk -18
+KPX cedilla comma -18
+KPX cedilla hyphen -18
+KPX cedilla period -18
+KPX cedilla slash -18
+KPX cedilla zero -18
+KPX cedilla one -18
+KPX cedilla two -18
+KPX cedilla four -18
+KPX cedilla six -18
+KPX cedilla seven -23
+KPX cedilla eight -150
+KPX cedilla nine -17
+KPX cedilla colon -87
+KPX cedilla semicolon -66
+KPX cedilla less -41
+KPX cedilla equal -145
+KPX cedilla greater -29
+KPX cedilla at -35
+KPX cedilla A -36
+KPX cedilla backslash -21
+KPX cedilla a -43
+KPX cedilla uni00A0 -18
+KPX cedilla multiply -23
+
+KPX ordmasculine numbersign -31
+KPX ordmasculine ampersand -18
+KPX ordmasculine parenleft -18
+KPX ordmasculine parenright -18
+KPX ordmasculine asterisk -18
+KPX ordmasculine comma -18
+KPX ordmasculine hyphen -18
+KPX ordmasculine period -18
+KPX ordmasculine slash -18
+KPX ordmasculine zero -18
+KPX ordmasculine one -18
+KPX ordmasculine two -18
+KPX ordmasculine four -18
+KPX ordmasculine six -18
+KPX ordmasculine seven -23
+KPX ordmasculine eight -150
+KPX ordmasculine nine -17
+KPX ordmasculine colon -87
+KPX ordmasculine semicolon -66
+KPX ordmasculine less -41
+KPX ordmasculine equal -145
+KPX ordmasculine greater -29
+KPX ordmasculine at -35
+KPX ordmasculine A -36
+KPX ordmasculine backslash -21
+KPX ordmasculine a -43
+KPX ordmasculine uni00A0 -18
+KPX ordmasculine multiply -23
+
+KPX guillemotright numbersign -20
+KPX guillemotright ampersand -14
+KPX guillemotright quotesingle -10
+KPX guillemotright parenleft -14
+KPX guillemotright parenright -14
+KPX guillemotright asterisk -14
+KPX guillemotright plus -10
+KPX guillemotright comma -14
+KPX guillemotright hyphen -14
+KPX guillemotright period -14
+KPX guillemotright slash -14
+KPX guillemotright zero -14
+KPX guillemotright one -14
+KPX guillemotright two -14
+KPX guillemotright three -10
+KPX guillemotright four -14
+KPX guillemotright five -10
+KPX guillemotright six -14
+KPX guillemotright at -22
+KPX guillemotright A -29
+KPX guillemotright a -31
+KPX guillemotright uni00A0 -14
+KPX guillemotright Atilde -10
+KPX guillemotright multiply -17
+
+KPX onequarter numbersign -20
+KPX onequarter ampersand -14
+KPX onequarter quotesingle -10
+KPX onequarter parenleft -14
+KPX onequarter parenright -14
+KPX onequarter asterisk -14
+KPX onequarter plus -10
+KPX onequarter comma -14
+KPX onequarter hyphen -14
+KPX onequarter period -14
+KPX onequarter slash -14
+KPX onequarter zero -14
+KPX onequarter one -14
+KPX onequarter two -14
+KPX onequarter three -10
+KPX onequarter four -14
+KPX onequarter five -10
+KPX onequarter six -14
+KPX onequarter at -22
+KPX onequarter A -29
+KPX onequarter a -31
+KPX onequarter uni00A0 -14
+KPX onequarter Atilde -10
+KPX onequarter multiply -17
+
+KPX onehalf numbersign -20
+KPX onehalf ampersand -14
+KPX onehalf quotesingle -10
+KPX onehalf parenleft -14
+KPX onehalf parenright -14
+KPX onehalf asterisk -14
+KPX onehalf plus -10
+KPX onehalf comma -14
+KPX onehalf hyphen -14
+KPX onehalf period -14
+KPX onehalf slash -14
+KPX onehalf zero -14
+KPX onehalf one -14
+KPX onehalf two -14
+KPX onehalf three -10
+KPX onehalf four -14
+KPX onehalf five -10
+KPX onehalf six -14
+KPX onehalf at -22
+KPX onehalf A -29
+KPX onehalf a -31
+KPX onehalf uni00A0 -14
+KPX onehalf Atilde -10
+KPX onehalf multiply -17
+
+KPX threequarters numbersign -20
+KPX threequarters ampersand -14
+KPX threequarters quotesingle -10
+KPX threequarters parenleft -14
+KPX threequarters parenright -14
+KPX threequarters asterisk -14
+KPX threequarters plus -10
+KPX threequarters comma -14
+KPX threequarters hyphen -14
+KPX threequarters period -14
+KPX threequarters slash -14
+KPX threequarters zero -14
+KPX threequarters one -14
+KPX threequarters two -14
+KPX threequarters three -10
+KPX threequarters four -14
+KPX threequarters five -10
+KPX threequarters six -14
+KPX threequarters at -22
+KPX threequarters A -29
+KPX threequarters a -31
+KPX threequarters uni00A0 -14
+KPX threequarters Atilde -10
+KPX threequarters multiply -17
+
+KPX questiondown percent -44
+KPX questiondown A -23
+KPX questiondown a -26
+KPX questiondown Egrave -17
+KPX questiondown Eacute -17
+KPX questiondown Igrave -47
+KPX questiondown Idieresis -47
+KPX questiondown Ntilde -47
+
+KPX Agrave numbersign -33
+KPX Agrave at -35
+KPX Agrave A -37
+KPX Agrave backslash -20
+KPX Agrave a -44
+KPX Agrave Ecircumflex -20
+KPX Agrave Edieresis -22
+KPX Agrave Iacute -20
+KPX Agrave Icircumflex -22
+KPX Agrave multiply -28
+
+KPX Aacute percent -44
+KPX Aacute A -23
+KPX Aacute a -26
+KPX Aacute Egrave -17
+KPX Aacute Eacute -17
+KPX Aacute Igrave -47
+KPX Aacute Idieresis -47
+KPX Aacute Ntilde -47
+
+KPX Acircumflex ampersand -14
+KPX Acircumflex quotesingle -9
+KPX Acircumflex parenleft -14
+KPX Acircumflex parenright -14
+KPX Acircumflex asterisk -14
+KPX Acircumflex plus -9
+KPX Acircumflex comma -14
+KPX Acircumflex hyphen -14
+KPX Acircumflex period -14
+KPX Acircumflex slash -14
+KPX Acircumflex zero -14
+KPX Acircumflex one -14
+KPX Acircumflex two -14
+KPX Acircumflex three -9
+KPX Acircumflex four -14
+KPX Acircumflex five -9
+KPX Acircumflex six -14
+KPX Acircumflex uni00A0 -14
+KPX Acircumflex Atilde -9
+
+KPX Atilde E -9
+KPX Atilde G -16
+KPX Atilde H -15
+KPX Atilde I -16
+KPX Atilde J -14
+KPX Atilde K -12
+KPX Atilde M -9
+KPX Atilde N -13
+KPX Atilde S -16
+KPX Atilde T -11
+KPX Atilde U -15
+KPX Atilde V -11
+KPX Atilde X -14
+KPX Atilde Y -17
+KPX Atilde Z -16
+KPX Atilde bracketleft -16
+KPX Atilde bracketright -16
+KPX Atilde exclamdown -14
+KPX Atilde cent -9
+KPX Atilde sterling -9
+KPX Atilde currency -9
+KPX Atilde yen -9
+KPX Atilde brokenbar -9
+KPX Atilde section -9
+KPX Atilde dieresis -9
+KPX Atilde copyright -16
+KPX Atilde ordfeminine -16
+KPX Atilde guillemotleft -16
+KPX Atilde logicalnot -16
+KPX Atilde registered -9
+KPX Atilde macron -9
+KPX Atilde degree -9
+KPX Atilde plusminus -9
+KPX Atilde acute -16
+KPX Atilde mu -16
+KPX Atilde paragraph -16
+KPX Atilde periodcentered -16
+KPX Atilde cedilla -16
+KPX Atilde ordmasculine -16
+KPX Atilde guillemotright -17
+KPX Atilde onequarter -17
+KPX Atilde onehalf -17
+KPX Atilde threequarters -17
+KPX Atilde questiondown -16
+KPX Atilde Aacute -16
+KPX Atilde Acircumflex -9
+KPX Atilde Adieresis -16
+KPX Atilde Egrave -27
+KPX Atilde Eacute -27
+
+KPX Adieresis numbersign -23
+KPX Adieresis ampersand -13
+KPX Adieresis parenleft -13
+KPX Adieresis parenright -13
+KPX Adieresis asterisk -13
+KPX Adieresis comma -13
+KPX Adieresis hyphen -13
+KPX Adieresis period -13
+KPX Adieresis slash -13
+KPX Adieresis zero -13
+KPX Adieresis one -13
+KPX Adieresis two -13
+KPX Adieresis four -13
+KPX Adieresis six -13
+KPX Adieresis at -29
+KPX Adieresis A -30
+KPX Adieresis a -36
+KPX Adieresis uni00A0 -13
+KPX Adieresis multiply -20
+
+KPX Egrave seven -66
+KPX Egrave eight -119
+KPX Egrave colon -57
+KPX Egrave semicolon -45
+KPX Egrave less -50
+KPX Egrave equal -123
+KPX Egrave greater -49
+KPX Egrave J -27
+KPX Egrave M -18
+KPX Egrave N -21
+KPX Egrave X -20
+KPX Egrave Z -16
+KPX Egrave backslash -41
+KPX Egrave bracketright -18
+KPX Egrave asciicircum -36
+KPX Egrave exclamdown -27
+KPX Egrave registered -18
+KPX Egrave macron -18
+KPX Egrave degree -18
+KPX Egrave plusminus -18
+KPX Egrave questiondown -18
+KPX Egrave Aacute -18
+KPX Egrave Acircumflex -18
+
+KPX Eacute seven -66
+KPX Eacute eight -119
+KPX Eacute colon -57
+KPX Eacute semicolon -45
+KPX Eacute less -50
+KPX Eacute equal -123
+KPX Eacute greater -49
+KPX Eacute J -27
+KPX Eacute M -18
+KPX Eacute N -21
+KPX Eacute X -20
+KPX Eacute Z -16
+KPX Eacute backslash -41
+KPX Eacute bracketright -18
+KPX Eacute asciicircum -36
+KPX Eacute exclamdown -27
+KPX Eacute registered -18
+KPX Eacute macron -18
+KPX Eacute degree -18
+KPX Eacute plusminus -18
+KPX Eacute questiondown -18
+KPX Eacute Aacute -18
+KPX Eacute Acircumflex -18
+
+KPX Ecircumflex percent -80
+KPX Ecircumflex E -20
+KPX Ecircumflex G -28
+KPX Ecircumflex H -36
+KPX Ecircumflex I -28
+KPX Ecircumflex K -24
+KPX Ecircumflex S -28
+KPX Ecircumflex U -36
+KPX Ecircumflex cent -20
+KPX Ecircumflex sterling -20
+KPX Ecircumflex currency -20
+KPX Ecircumflex yen -20
+KPX Ecircumflex brokenbar -20
+KPX Ecircumflex section -20
+KPX Ecircumflex dieresis -20
+KPX Ecircumflex copyright -28
+KPX Ecircumflex ordfeminine -28
+KPX Ecircumflex guillemotleft -28
+KPX Ecircumflex logicalnot -28
+KPX Ecircumflex plusminus 17
+KPX Ecircumflex acute -28
+KPX Ecircumflex mu -28
+KPX Ecircumflex paragraph -28
+KPX Ecircumflex periodcentered -28
+KPX Ecircumflex cedilla -28
+KPX Ecircumflex ordmasculine -28
+KPX Ecircumflex Adieresis -28
+KPX Ecircumflex Igrave -258
+KPX Ecircumflex Idieresis -258
+KPX Ecircumflex Ntilde -258
+
+KPX Edieresis plusminus 40
+
+KPX Igrave quotesingle -37
+KPX Igrave plus -37
+KPX Igrave three -37
+KPX Igrave five -37
+KPX Igrave eight -119
+KPX Igrave nine -36
+KPX Igrave colon -102
+KPX Igrave semicolon -79
+KPX Igrave equal -130
+KPX Igrave J -20
+KPX Igrave X -18
+KPX Igrave Z -45
+KPX Igrave bracketleft -33
+KPX Igrave bracketright -48
+KPX Igrave exclamdown -20
+KPX Igrave questiondown -48
+KPX Igrave Aacute -48
+KPX Igrave Atilde -37
+KPX Igrave Ecircumflex -237
+KPX Igrave Edieresis -241
+KPX Igrave Iacute -237
+KPX Igrave Icircumflex -241
+
+KPX Iacute percent -80
+KPX Iacute E -20
+KPX Iacute G -28
+KPX Iacute H -36
+KPX Iacute I -28
+KPX Iacute K -24
+KPX Iacute S -28
+KPX Iacute U -36
+KPX Iacute cent -20
+KPX Iacute sterling -20
+KPX Iacute currency -20
+KPX Iacute yen -20
+KPX Iacute brokenbar -20
+KPX Iacute section -20
+KPX Iacute dieresis -20
+KPX Iacute copyright -28
+KPX Iacute ordfeminine -28
+KPX Iacute guillemotleft -28
+KPX Iacute logicalnot -28
+KPX Iacute plusminus 18
+KPX Iacute acute -28
+KPX Iacute mu -28
+KPX Iacute paragraph -28
+KPX Iacute periodcentered -28
+KPX Iacute cedilla -28
+KPX Iacute ordmasculine -28
+KPX Iacute Adieresis -28
+KPX Iacute Igrave -258
+KPX Iacute Idieresis -258
+KPX Iacute Ntilde -258
+
+KPX Icircumflex plusminus 40
+
+KPX Idieresis quotesingle -37
+KPX Idieresis plus -37
+KPX Idieresis three -37
+KPX Idieresis five -37
+KPX Idieresis eight -119
+KPX Idieresis nine -36
+KPX Idieresis colon -102
+KPX Idieresis semicolon -79
+KPX Idieresis equal -130
+KPX Idieresis J -20
+KPX Idieresis X -18
+KPX Idieresis Z -45
+KPX Idieresis bracketleft -33
+KPX Idieresis bracketright -48
+KPX Idieresis exclamdown -20
+KPX Idieresis questiondown -48
+KPX Idieresis Aacute -48
+KPX Idieresis Atilde -37
+KPX Idieresis Ecircumflex -237
+KPX Idieresis Edieresis -241
+KPX Idieresis Iacute -237
+KPX Idieresis Icircumflex -241
+
+KPX Ograve eight -102
+KPX Ograve colon -26
+KPX Ograve equal -61
+
+KPX Oacute seven -27
+KPX Oacute eight -112
+KPX Oacute colon -47
+KPX Oacute semicolon -38
+KPX Oacute less -25
+KPX Oacute equal -95
+KPX Oacute greater -25
+KPX Oacute backslash -27
+
+
+KPX multiply percent -49
+KPX multiply degree 19
+
+EndKernPairs
+EndKernData
+EndFontMetrics
